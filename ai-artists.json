@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 1994,
+  "count": 2004,
   "artists": [
     {
       "name": ".aali",
@@ -1010,6 +1010,31 @@
       ]
     },
     {
+      "name": "ALBRT Albert Palkowsky",
+      "spotify": {
+        "artistId": "6OuKzycdKakKBpqlZpSgxx",
+        "artistUri": "spotify:artist:6OuKzycdKakKBpqlZpSgxx",
+        "artistUrl": "https://open.spotify.com/artist/6OuKzycdKakKBpqlZpSgxx"
+      },
+      "verifiedAt": "2026-11-29T20:21:36.938Z",
+      "tracks": [
+        {
+          "title": "Znów czuję chłód - Radio Edit",
+          "isrc": "QTAFD2655656",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b9e586845824a6dec586a852",
+          "spotify": {
+            "trackUri": "spotify:track:35h6GyilywuT3EBWWWm6Ie",
+            "trackUrl": "https://open.spotify.com/track/35h6GyilywuT3EBWWWm6Ie",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Alejo",
       "spotify": {
         "artistId": "11oPCILcT2nx0XyQPkLOml",
@@ -1232,6 +1257,31 @@
       ]
     },
     {
+      "name": "Alexandra Vesper",
+      "spotify": {
+        "artistId": "0UzgXOiQZnuKPUUQNdjLlQ",
+        "artistUri": "spotify:artist:0UzgXOiQZnuKPUUQNdjLlQ",
+        "artistUrl": "https://open.spotify.com/artist/0UzgXOiQZnuKPUUQNdjLlQ"
+      },
+      "verifiedAt": "2026-11-29T20:19:56.907Z",
+      "tracks": [
+        {
+          "title": "Spreadsheets",
+          "isrc": "QTAFD2691127",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2735b1d4e4d30bd8c5cf41ea4e6",
+          "spotify": {
+            "trackUri": "spotify:track:5DyMa31CZgjReFJQXnIGCV",
+            "trackUrl": "https://open.spotify.com/track/5DyMa31CZgjReFJQXnIGCV",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "alfclub",
       "spotify": {
         "artistId": "6B5L6WDR17RNQYGGPLXKBC",
@@ -1288,6 +1338,31 @@
           "spotify": {
             "trackUri": "spotify:track:0kIhbBKAfy77tmh4M6XVVU",
             "trackUrl": "https://open.spotify.com/track/0kIhbBKAfy77tmh4M6XVVU",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ali Em-K Bright",
+      "spotify": {
+        "artistId": "5VQp6v9yauFhcXVxK5hXeo",
+        "artistUri": "spotify:artist:5VQp6v9yauFhcXVxK5hXeo",
+        "artistUrl": "https://open.spotify.com/artist/5VQp6v9yauFhcXVxK5hXeo"
+      },
+      "verifiedAt": "2026-11-29T20:16:11.682Z",
+      "tracks": [
+        {
+          "title": "On the Floor",
+          "isrc": "QTAFD2637017",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27378187022959825c6649d2e26",
+          "spotify": {
+            "trackUri": "spotify:track:6NOxVQ4CQzX2BcViNmfcR3",
+            "trackUrl": "https://open.spotify.com/track/6NOxVQ4CQzX2BcViNmfcR3",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -8351,6 +8426,31 @@
       ]
     },
     {
+      "name": "Daniel Raz",
+      "spotify": {
+        "artistId": "4S681FjTZgExceZFr4Igit",
+        "artistUri": "spotify:artist:4S681FjTZgExceZFr4Igit",
+        "artistUrl": "https://open.spotify.com/artist/4S681FjTZgExceZFr4Igit"
+      },
+      "verifiedAt": "2026-11-30T11:43:43.971Z",
+      "tracks": [
+        {
+          "title": "Round And Round",
+          "isrc": "QTAF92637497",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27335b6cda022b132d302f6d8a7",
+          "spotify": {
+            "trackUri": "spotify:track:30G5GVfFMkynMDpFPLH9kT",
+            "trackUrl": "https://open.spotify.com/track/30G5GVfFMkynMDpFPLH9kT",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Daniele Rizzo",
       "spotify": {
         "artistId": "1x5xBsyAeP2CrtTkUh53kl",
@@ -10453,6 +10553,31 @@
             "albumUri": "spotify:album:4MWdkJfvdJkA6KXeDUpSEf",
             "albumUrl": "https://open.spotify.com/album/4MWdkJfvdJkA6KXeDUpSEf",
             "albumName": "LLEGO EL MOMENTO"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DJ Bibo1312",
+      "spotify": {
+        "artistId": "6uxiOa1kURg0MFND7QzXob",
+        "artistUri": "spotify:artist:6uxiOa1kURg0MFND7QzXob",
+        "artistUrl": "https://open.spotify.com/artist/6uxiOa1kURg0MFND7QzXob"
+      },
+      "verifiedAt": "2026-11-29T20:25:10.338Z",
+      "tracks": [
+        {
+          "title": "The Son of the Violin",
+          "isrc": "DEH742626247",
+          "releaseDate": "2026-11-13",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273eaef5bf5a2f79d7816565474",
+          "spotify": {
+            "trackUri": "spotify:track:5LsLPiEin3WLrcv9kJ7W7C",
+            "trackUrl": "https://open.spotify.com/track/5LsLPiEin3WLrcv9kJ7W7C",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -16337,6 +16462,31 @@
       ]
     },
     {
+      "name": "EnrapturingCultures7766",
+      "spotify": {
+        "artistId": "1ktKgr7cmNIyT69TsvtX67",
+        "artistUri": "spotify:artist:1ktKgr7cmNIyT69TsvtX67",
+        "artistUrl": "https://open.spotify.com/artist/1ktKgr7cmNIyT69TsvtX67"
+      },
+      "verifiedAt": "2026-11-29T20:14:54.551Z",
+      "tracks": [
+        {
+          "title": "Intergalactic Horizon - Club Pulse",
+          "isrc": "QTAFD2685658",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273a42b349b15ed694a4e78eb6f",
+          "spotify": {
+            "trackUri": "spotify:track:39cOjtqTRBgp6jHGfYYS2s",
+            "trackUrl": "https://open.spotify.com/track/39cOjtqTRBgp6jHGfYYS2s",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Enveaux",
       "spotify": {
         "artistId": "5CUADAUI6goury3ZRKnD30",
@@ -21695,6 +21845,31 @@
       ]
     },
     {
+      "name": "Iveagh Parade",
+      "spotify": {
+        "artistId": "7zM8JZMybVkvB6YbIyxXYH",
+        "artistUri": "spotify:artist:7zM8JZMybVkvB6YbIyxXYH",
+        "artistUrl": "https://open.spotify.com/artist/7zM8JZMybVkvB6YbIyxXYH"
+      },
+      "verifiedAt": "2026-11-29T20:17:48.637Z",
+      "tracks": [
+        {
+          "title": "Abdication",
+          "isrc": "QTAFB2622123",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736407e73442299eb747177314",
+          "spotify": {
+            "trackUri": "spotify:track:7qsIpQUgwuZBK9Ok6lcvHV",
+            "trackUrl": "https://open.spotify.com/track/7qsIpQUgwuZBK9Ok6lcvHV",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "IVIANNY",
       "spotify": {
         "artistId": "57MXoKRJYcK0s7Ka7CVQKg",
@@ -23712,6 +23887,31 @@
           "spotify": {
             "trackUri": "spotify:track:1VP4H6zLEhmnzIkmoZEhCE",
             "trackUrl": "https://open.spotify.com/track/1VP4H6zLEhmnzIkmoZEhCE",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Joko Hauer",
+      "spotify": {
+        "artistId": "44OpjVGuirXpTX4sMTIdR1",
+        "artistUri": "spotify:artist:44OpjVGuirXpTX4sMTIdR1",
+        "artistUrl": "https://open.spotify.com/artist/44OpjVGuirXpTX4sMTIdR1"
+      },
+      "verifiedAt": "2026-11-29T20:14:53.839Z",
+      "tracks": [
+        {
+          "title": "Speaking In Silence",
+          "isrc": "QTAFD2696590",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273ebe6e6cfc90c2ce30c6bd900",
+          "spotify": {
+            "trackUri": "spotify:track:2uMjNrbezPpm0X2F4tz4CR",
+            "trackUrl": "https://open.spotify.com/track/2uMjNrbezPpm0X2F4tz4CR",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -40337,6 +40537,31 @@
       ]
     },
     {
+      "name": "Robby Lovely",
+      "spotify": {
+        "artistId": "0NZMWqj6w3u4pENvplHbKH",
+        "artistUri": "spotify:artist:0NZMWqj6w3u4pENvplHbKH",
+        "artistUrl": "https://open.spotify.com/artist/0NZMWqj6w3u4pENvplHbKH"
+      },
+      "verifiedAt": "2026-11-29T20:15:40.664Z",
+      "tracks": [
+        {
+          "title": "Red Like Mars",
+          "isrc": "QTAFA2629822",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27373a974a9769e36c0507017c3",
+          "spotify": {
+            "trackUri": "spotify:track:5E9WlaQMVrofKZvRmuqEAu",
+            "trackUrl": "https://open.spotify.com/track/5E9WlaQMVrofKZvRmuqEAu",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "RobElectroSpinner",
       "spotify": {
         "artistId": "5Z7iXPExQ8ir7zT1L2S91y",
@@ -43393,6 +43618,31 @@
           "spotify": {
             "trackUri": "spotify:track:25fWeS5py1mAh34ZXt4sT1",
             "trackUrl": "https://open.spotify.com/track/25fWeS5py1mAh34ZXt4sT1",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "So Hum Collective",
+      "spotify": {
+        "artistId": "5iJE2oQM1mlSRBNbNRsMd2",
+        "artistUri": "spotify:artist:5iJE2oQM1mlSRBNbNRsMd2",
+        "artistUrl": "https://open.spotify.com/artist/5iJE2oQM1mlSRBNbNRsMd2"
+      },
+      "verifiedAt": "2026-11-29T20:14:10.415Z",
+      "tracks": [
+        {
+          "title": "Xylem",
+          "isrc": "QTAFD2676443",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2738872c0f0c5d1b200fa9b1fff",
+          "spotify": {
+            "trackUri": "spotify:track:1iOho90Df6X2tWT82H3TgA",
+            "trackUrl": "https://open.spotify.com/track/1iOho90Df6X2tWT82H3TgA",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
