@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2034,
+  "count": 2059,
   "artists": [
     {
       "name": ".aali",
@@ -1488,6 +1488,31 @@
           "spotify": {
             "trackUri": "spotify:track:4f9GezHHGPu0RWYzkyhh76",
             "trackUrl": "https://open.spotify.com/track/4f9GezHHGPu0RWYzkyhh76",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Alma Ritmo",
+      "spotify": {
+        "artistId": "7xIK7QYbaGBfLJJsnHilQ1",
+        "artistUri": "spotify:artist:7xIK7QYbaGBfLJJsnHilQ1",
+        "artistUrl": "https://open.spotify.com/artist/7xIK7QYbaGBfLJJsnHilQ1"
+      },
+      "verifiedAt": "2026-12-02T19:40:49.937Z",
+      "tracks": [
+        {
+          "title": "Above The Fog",
+          "isrc": "QTAFB2666281",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2739b5bf61e1b48bc0d0d481e20",
+          "spotify": {
+            "trackUri": "spotify:track:1q2sNRyEkPdeGAlGjquBVG",
+            "trackUrl": "https://open.spotify.com/track/1q2sNRyEkPdeGAlGjquBVG",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -13691,6 +13716,31 @@
       ]
     },
     {
+      "name": "Dj_Alpha 2000",
+      "spotify": {
+        "artistId": "469MAnHU8VYNCXJ82DSm2E",
+        "artistUri": "spotify:artist:469MAnHU8VYNCXJ82DSm2E",
+        "artistUrl": "https://open.spotify.com/artist/469MAnHU8VYNCXJ82DSm2E"
+      },
+      "verifiedAt": "2026-12-02T19:43:09.445Z",
+      "tracks": [
+        {
+          "title": "I’ll Sing With You (Bis du wieder singen kannst)",
+          "isrc": "QTAFF2668186",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736239a60ad09418d692425200",
+          "spotify": {
+            "trackUri": "spotify:track:17Jt8S9ZmJ1y4q3sFP56Mq",
+            "trackUrl": "https://open.spotify.com/track/17Jt8S9ZmJ1y4q3sFP56Mq",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Dj_Bari",
       "spotify": {
         "artistId": "1ux7NbTc3urxDaX39wirzk",
@@ -13708,6 +13758,31 @@
           "spotify": {
             "trackUri": "spotify:track:4VWGlrt1HP0PqrHX9a9obO",
             "trackUrl": "https://open.spotify.com/track/4VWGlrt1HP0PqrHX9a9obO",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dj_Biohazard",
+      "spotify": {
+        "artistId": "632TjL0IKFg00qiQDerT7s",
+        "artistUri": "spotify:artist:632TjL0IKFg00qiQDerT7s",
+        "artistUrl": "https://open.spotify.com/artist/632TjL0IKFg00qiQDerT7s"
+      },
+      "verifiedAt": "2026-12-02T19:48:00.952Z",
+      "tracks": [
+        {
+          "title": "Christmas Angel - Special Version",
+          "isrc": "QTAF52644445",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273780290b22e249c8fb9d88e7f",
+          "spotify": {
+            "trackUri": "spotify:track:4aNtcRycYszat5eiTEpvFA",
+            "trackUrl": "https://open.spotify.com/track/4aNtcRycYszat5eiTEpvFA",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -17251,6 +17326,31 @@
       ]
     },
     {
+      "name": "FeelingTheVibes",
+      "spotify": {
+        "artistId": "6QNvBe6WOX3u2529OM8dRN",
+        "artistUri": "spotify:artist:6QNvBe6WOX3u2529OM8dRN",
+        "artistUrl": "https://open.spotify.com/artist/6QNvBe6WOX3u2529OM8dRN"
+      },
+      "verifiedAt": "2026-12-02T19:47:03.612Z",
+      "tracks": [
+        {
+          "title": "COUNTDOWN KISS",
+          "isrc": "QT6FJ2680031",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e2873b06cb1d30625365b4af",
+          "spotify": {
+            "trackUri": "spotify:track:3qgFCNjX9Pc1K3OHCer66H",
+            "trackUrl": "https://open.spotify.com/track/3qgFCNjX9Pc1K3OHCer66H",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Fehell",
       "spotify": {
         "artistId": "0oxRxnhUC4fNBu1V4q7ant",
@@ -17865,6 +17965,31 @@
           "spotify": {
             "trackUri": "spotify:track:2Rm0LBF9QGuO5UMyu99cS8",
             "trackUrl": "https://open.spotify.com/track/2Rm0LBF9QGuO5UMyu99cS8",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Foistware",
+      "spotify": {
+        "artistId": "2DEFaS9thGrxRzDv46KYgH",
+        "artistUri": "spotify:artist:2DEFaS9thGrxRzDv46KYgH",
+        "artistUrl": "https://open.spotify.com/artist/2DEFaS9thGrxRzDv46KYgH"
+      },
+      "verifiedAt": "2026-12-02T19:39:25.300Z",
+      "tracks": [
+        {
+          "title": "BIG DΛTA ENERGY",
+          "isrc": "QTA882692258",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273b90ac27442a0ef0b95b0f88d",
+          "spotify": {
+            "trackUri": "spotify:track:6BQXVikr5i2OpnL3vtSLyM",
+            "trackUrl": "https://open.spotify.com/track/6BQXVikr5i2OpnL3vtSLyM",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -19081,6 +19206,31 @@
       ]
     },
     {
+      "name": "Gillett Project",
+      "spotify": {
+        "artistId": "0f6iEMUyWkfaeWPMTd4Bfd",
+        "artistUri": "spotify:artist:0f6iEMUyWkfaeWPMTd4Bfd",
+        "artistUrl": "https://open.spotify.com/artist/0f6iEMUyWkfaeWPMTd4Bfd"
+      },
+      "verifiedAt": "2026-12-02T19:46:40.842Z",
+      "tracks": [
+        {
+          "title": "Something New",
+          "isrc": "QTA842633100",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27364da1e706815e2dd65f91698",
+          "spotify": {
+            "trackUri": "spotify:track:3FWUArPxq5rkWjJZYFagad",
+            "trackUrl": "https://open.spotify.com/track/3FWUArPxq5rkWjJZYFagad",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "GIN TONIQ",
       "spotify": {
         "artistId": "1Pq927tCFkp964ajxjeni7",
@@ -20126,6 +20276,31 @@
           "spotify": {
             "trackUri": "spotify:track:1Mu0b7QUXK4MKoarK1uJwt",
             "trackUrl": "https://open.spotify.com/track/1Mu0b7QUXK4MKoarK1uJwt",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "HANNAH",
+      "spotify": {
+        "artistId": "0brHDzPOwtxe42GhE4WNld",
+        "artistUri": "spotify:artist:0brHDzPOwtxe42GhE4WNld",
+        "artistUrl": "https://open.spotify.com/artist/0brHDzPOwtxe42GhE4WNld"
+      },
+      "verifiedAt": "2026-12-02T12:21:07.705Z",
+      "tracks": [
+        {
+          "title": "Where The Day Turns Gold",
+          "isrc": "QTAFE2616936",
+          "releaseDate": "2026-11-29",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273028279d1ffa6d712ffd1cd4d",
+          "spotify": {
+            "trackUri": "spotify:track:6fTYE6kijtAO3vHzXQpAyP",
+            "trackUrl": "https://open.spotify.com/track/6fTYE6kijtAO3vHzXQpAyP",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -22379,6 +22554,31 @@
           "spotify": {
             "trackUri": "spotify:track:7aGV8P32M0yMJjT48EMQW9",
             "trackUrl": "https://open.spotify.com/track/7aGV8P32M0yMJjT48EMQW9",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "J2PG",
+      "spotify": {
+        "artistId": "5AJbPlKYvbX71zzNrlMhIQ",
+        "artistUri": "spotify:artist:5AJbPlKYvbX71zzNrlMhIQ",
+        "artistUrl": "https://open.spotify.com/artist/5AJbPlKYvbX71zzNrlMhIQ"
+      },
+      "verifiedAt": "2026-12-02T19:51:05.083Z",
+      "tracks": [
+        {
+          "title": "J’aime pas Noël",
+          "isrc": "FRPF72604811",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273d66590fc4f4286f1ba9c1585",
+          "spotify": {
+            "trackUri": "spotify:track:7zzSTwJH03Mv8wT0x6Sudv",
+            "trackUrl": "https://open.spotify.com/track/7zzSTwJH03Mv8wT0x6Sudv",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -27407,6 +27607,87 @@
       ]
     },
     {
+      "name": "L.porsche",
+      "spotify": {
+        "artistId": "5YrhURGRkitoBZ0Gnaw50n",
+        "artistUri": "spotify:artist:5YrhURGRkitoBZ0Gnaw50n",
+        "artistUrl": "https://open.spotify.com/artist/5YrhURGRkitoBZ0Gnaw50n"
+      },
+      "verifiedAt": "2026-12-02T12:20:11.421Z",
+      "tracks": [
+        {
+          "title": "From Geneva with Love",
+          "isrc": "DEAR42655903",
+          "releaseDate": "2026-11-29",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27307db897cee1237981beb332c",
+          "spotify": {
+            "trackUri": "spotify:track:18y5xOZeRQDO3AS7R2TmWE",
+            "trackUrl": "https://open.spotify.com/track/18y5xOZeRQDO3AS7R2TmWE",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Echoes of Geneva",
+          "isrc": "DEAR42656464",
+          "releaseDate": "2026-11-24",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e68dfce02bb27ca61fb96efa",
+          "spotify": {
+            "trackUri": "spotify:track:1TWQpSbdeLmdYIt49J7NnT",
+            "trackUrl": "https://open.spotify.com/track/1TWQpSbdeLmdYIt49J7NnT",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Geneva Underground",
+          "isrc": "DEAR42658095",
+          "releaseDate": "2026-11-16",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2739480197ef4d47385303e6756",
+          "spotify": {
+            "trackUri": "spotify:track:2e6C5oPcUZdT1Arwt3Dv9g",
+            "trackUrl": "https://open.spotify.com/track/2e6C5oPcUZdT1Arwt3Dv9g",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Rhythm of Geneva",
+          "isrc": "DEAR42658450",
+          "releaseDate": "2026-11-10",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273189a5cc3d171be5f4a0f4705",
+          "spotify": {
+            "trackUri": "spotify:track:2WFfysBZVzozH7YgCQYgIg",
+            "trackUrl": "https://open.spotify.com/track/2WFfysBZVzozH7YgCQYgIg",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "GENEVA AFTER DARK",
+          "isrc": "DEAR42659811",
+          "releaseDate": "2026-11-02",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273832360e6da6c12e1c15473a4",
+          "spotify": {
+            "trackUri": "spotify:track:2z4gaj68oM1YnDpm2h5R4P",
+            "trackUrl": "https://open.spotify.com/track/2z4gaj68oM1YnDpm2h5R4P",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "l'l",
       "spotify": {
         "artistId": "6TeKNTXVphIQuzIzVHY1DG",
@@ -29772,6 +30053,31 @@
       ]
     },
     {
+      "name": "Malcolm Lewis",
+      "spotify": {
+        "artistId": "6hZo58DnbUVNj1VTBNhZbR",
+        "artistUri": "spotify:artist:6hZo58DnbUVNj1VTBNhZbR",
+        "artistUrl": "https://open.spotify.com/artist/6hZo58DnbUVNj1VTBNhZbR"
+      },
+      "verifiedAt": "2026-12-02T12:29:45.923Z",
+      "tracks": [
+        {
+          "title": "Caps and Jeans",
+          "isrc": "ZAKIV2641122",
+          "releaseDate": "2026-11-30",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a5aea413bfc707ffbcbbe524",
+          "spotify": {
+            "trackUri": "spotify:track:23F0rTQdAXNput2vS87QOw",
+            "trackUrl": "https://open.spotify.com/track/23F0rTQdAXNput2vS87QOw",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Mallu asur",
       "spotify": {
         "artistId": "21lT42YNfwhNJXgJar1nVM",
@@ -30850,6 +31156,31 @@
             "albumUri": "spotify:album:1tTMj6WgJukON5bsmBHg5h",
             "albumUrl": "https://open.spotify.com/album/1tTMj6WgJukON5bsmBHg5h",
             "albumName": "Neon Nightloft"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mauro Master dj",
+      "spotify": {
+        "artistId": "7ecH70F0Hr1ilHXU2UDIf2",
+        "artistUri": "spotify:artist:7ecH70F0Hr1ilHXU2UDIf2",
+        "artistUrl": "https://open.spotify.com/artist/7ecH70F0Hr1ilHXU2UDIf2"
+      },
+      "verifiedAt": "2026-12-02T19:47:32.412Z",
+      "tracks": [
+        {
+          "title": "Tribute to all dj's",
+          "isrc": "QTAF22669502",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273ae1eee7ae964a066abc84143",
+          "spotify": {
+            "trackUri": "spotify:track:4LLwp3xr5m8C9oXrZWB6Kw",
+            "trackUrl": "https://open.spotify.com/track/4LLwp3xr5m8C9oXrZWB6Kw",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -34086,6 +34417,31 @@
       ]
     },
     {
+      "name": "Neon Drifter",
+      "spotify": {
+        "artistId": "5HA4Mons02ibM4b2o07Ig9",
+        "artistUri": "spotify:artist:5HA4Mons02ibM4b2o07Ig9",
+        "artistUrl": "https://open.spotify.com/artist/5HA4Mons02ibM4b2o07Ig9"
+      },
+      "verifiedAt": "2026-12-02T19:48:01.735Z",
+      "tracks": [
+        {
+          "title": "8 Am",
+          "isrc": "DEAR42658807",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27352246da335469f6175a17a8e",
+          "spotify": {
+            "trackUri": "spotify:track:4pquaF2sRjXLfNEjScKV2w",
+            "trackUrl": "https://open.spotify.com/track/4pquaF2sRjXLfNEjScKV2w",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Neon Kestrel",
       "spotify": {
         "artistId": "55IhNPG6Vw7IsJv00XBqtk",
@@ -35247,6 +35603,31 @@
           "spotify": {
             "trackUri": "spotify:track:4hLaxGJbt3TFXEPd6FMj5M",
             "trackUrl": "https://open.spotify.com/track/4hLaxGJbt3TFXEPd6FMj5M",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Noll Zpänn",
+      "spotify": {
+        "artistId": "70I69wUVJKVCt3OSV1Na4m",
+        "artistUri": "spotify:artist:70I69wUVJKVCt3OSV1Na4m",
+        "artistUrl": "https://open.spotify.com/artist/70I69wUVJKVCt3OSV1Na4m"
+      },
+      "verifiedAt": "2026-12-02T19:42:05.991Z",
+      "tracks": [
+        {
+          "title": "Julens Melodi",
+          "isrc": "QTA7U2655573",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a7539f16d44cc570063d5de9",
+          "spotify": {
+            "trackUri": "spotify:track:7mZnSctfiLkY5rCeA7MzFn",
+            "trackUrl": "https://open.spotify.com/track/7mZnSctfiLkY5rCeA7MzFn",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -39456,6 +39837,31 @@
       ]
     },
     {
+      "name": "RafaCalero",
+      "spotify": {
+        "artistId": "7LFN027hZsT7H6XjN0Us6W",
+        "artistUri": "spotify:artist:7LFN027hZsT7H6XjN0Us6W",
+        "artistUrl": "https://open.spotify.com/artist/7LFN027hZsT7H6XjN0Us6W"
+      },
+      "verifiedAt": "2026-12-02T19:39:09.261Z",
+      "tracks": [
+        {
+          "title": "80 kilos de Humanidad",
+          "isrc": "QTAFF2626023",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273dc9575e326f5985c2f362a72",
+          "spotify": {
+            "trackUri": "spotify:track:5jt7oblwA0MHHOYHdwoq7i",
+            "trackUrl": "https://open.spotify.com/track/5jt7oblwA0MHHOYHdwoq7i",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "RAFELINA MC",
       "spotify": {
         "artistId": "5ADcDnPhTARBROrPXa34hz",
@@ -40873,6 +41279,31 @@
       ]
     },
     {
+      "name": "Rita Duran",
+      "spotify": {
+        "artistId": "68YDypuDYscYEr1NINXXvN",
+        "artistUri": "spotify:artist:68YDypuDYscYEr1NINXXvN",
+        "artistUrl": "https://open.spotify.com/artist/68YDypuDYscYEr1NINXXvN"
+      },
+      "verifiedAt": "2026-12-02T19:38:54.931Z",
+      "tracks": [
+        {
+          "title": "Christmas Forever",
+          "isrc": "QTAF92686219",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2733cdeadb3bfe5c9c7de051ba1",
+          "spotify": {
+            "trackUri": "spotify:track:4IO6pbbPvD4Z3HLFW4UjDD",
+            "trackUrl": "https://open.spotify.com/track/4IO6pbbPvD4Z3HLFW4UjDD",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "RitmoWillElectroHouse",
       "spotify": {
         "artistId": "2fNfghpm2oW0mFHbgW85VA",
@@ -40915,6 +41346,31 @@
           "spotify": {
             "trackUri": "spotify:track:4XG0fx814GmliuzlPeWHIK",
             "trackUrl": "https://open.spotify.com/track/4XG0fx814GmliuzlPeWHIK",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Riwey",
+      "spotify": {
+        "artistId": "0zfaK63OxcJ7sVbX6W5EZs",
+        "artistUri": "spotify:artist:0zfaK63OxcJ7sVbX6W5EZs",
+        "artistUrl": "https://open.spotify.com/artist/0zfaK63OxcJ7sVbX6W5EZs"
+      },
+      "verifiedAt": "2026-12-02T19:53:01.159Z",
+      "tracks": [
+        {
+          "title": "close your eyes",
+          "isrc": "QTAFF2668835",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c565d7b6a7a9720dc2f8a4b3",
+          "spotify": {
+            "trackUri": "spotify:track:3PVRM4LHfneGRbEgy9HSyP",
+            "trackUrl": "https://open.spotify.com/track/3PVRM4LHfneGRbEgy9HSyP",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -42746,6 +43202,31 @@
             "albumUri": "spotify:album:3aRtDr081fbfVo3kxw4WCk",
             "albumUrl": "https://open.spotify.com/album/3aRtDr081fbfVo3kxw4WCk",
             "albumName": "Transmission"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sardak Agarson",
+      "spotify": {
+        "artistId": "4GCdbXMTCo3i0eGEP3YWqA",
+        "artistUri": "spotify:artist:4GCdbXMTCo3i0eGEP3YWqA",
+        "artistUrl": "https://open.spotify.com/artist/4GCdbXMTCo3i0eGEP3YWqA"
+      },
+      "verifiedAt": "2026-12-02T19:50:50.661Z",
+      "tracks": [
+        {
+          "title": "Where The Sea Calls",
+          "isrc": "INGE62622843",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a16db4b1beb5fb11c109b8ac",
+          "spotify": {
+            "trackUri": "spotify:track:7ipAlaI4rhDWTPZJ5ESWWd",
+            "trackUrl": "https://open.spotify.com/track/7ipAlaI4rhDWTPZJ5ESWWd",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -45040,6 +45521,31 @@
       ]
     },
     {
+      "name": "STB Oasis",
+      "spotify": {
+        "artistId": "0IBs7xbdegej2KQGioAxJv",
+        "artistUri": "spotify:artist:0IBs7xbdegej2KQGioAxJv",
+        "artistUrl": "https://open.spotify.com/artist/0IBs7xbdegej2KQGioAxJv"
+      },
+      "verifiedAt": "2026-12-02T19:57:48.689Z",
+      "tracks": [
+        {
+          "title": "Cade il velo di Maya",
+          "isrc": "QTAFD2679574",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27397021c280b37a46166bafafd",
+          "spotify": {
+            "trackUri": "spotify:track:5FI5LIPruG5ncw9Ho3tBY6",
+            "trackUrl": "https://open.spotify.com/track/5FI5LIPruG5ncw9Ho3tBY6",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Stefan Has",
       "spotify": {
         "artistId": "4WyaA3HApwuV2YDC6Hxmgr",
@@ -46053,6 +46559,31 @@
       ]
     },
     {
+      "name": "synthsoulsolo",
+      "spotify": {
+        "artistId": "2j9CbeP6V8lxxseLM9LqVS",
+        "artistUri": "spotify:artist:2j9CbeP6V8lxxseLM9LqVS",
+        "artistUrl": "https://open.spotify.com/artist/2j9CbeP6V8lxxseLM9LqVS"
+      },
+      "verifiedAt": "2026-12-02T19:51:05.912Z",
+      "tracks": [
+        {
+          "title": "Carry The Dawn",
+          "isrc": "QTAFF2626518",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273da94eebb03d1b316e6e8a36d",
+          "spotify": {
+            "trackUri": "spotify:track:05rRziWjj3iTMOGynjKIdj",
+            "trackUrl": "https://open.spotify.com/track/05rRziWjj3iTMOGynjKIdj",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "SyNthStep Walker",
       "spotify": {
         "artistId": "4k4uFL5ThhvgG2Y4tgyu75",
@@ -46409,6 +46940,31 @@
           "spotify": {
             "trackUri": "spotify:track:1HyujMi5XneRYe4i3VU5kk",
             "trackUrl": "https://open.spotify.com/track/1HyujMi5XneRYe4i3VU5kk",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tallman",
+      "spotify": {
+        "artistId": "5th0oojVsoLTYXJnqfrIi4",
+        "artistUri": "spotify:artist:5th0oojVsoLTYXJnqfrIi4",
+        "artistUrl": "https://open.spotify.com/artist/5th0oojVsoLTYXJnqfrIi4"
+      },
+      "verifiedAt": "2026-12-02T12:44:34.709Z",
+      "tracks": [
+        {
+          "title": "Paying Attention",
+          "isrc": "QTAFE2628858",
+          "releaseDate": "2026-11-29",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273df996d07d66ae538776dc10c",
+          "spotify": {
+            "trackUri": "spotify:track:6Z6IiguYPVoT8WsJUah6vD",
+            "trackUrl": "https://open.spotify.com/track/6Z6IiguYPVoT8WsJUah6vD",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -49358,6 +49914,31 @@
       ]
     },
     {
+      "name": "TSLiggettHitmaker",
+      "spotify": {
+        "artistId": "1vLXjSCnjAk2ZwKjTeMPHO",
+        "artistUri": "spotify:artist:1vLXjSCnjAk2ZwKjTeMPHO",
+        "artistUrl": "https://open.spotify.com/artist/1vLXjSCnjAk2ZwKjTeMPHO"
+      },
+      "verifiedAt": "2026-12-02T19:57:07.322Z",
+      "tracks": [
+        {
+          "title": "Hot For Not",
+          "isrc": "QTAFF2686708",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273580f72b56f8229db041b30af",
+          "spotify": {
+            "trackUri": "spotify:track:3Srr3yQyxwF9e9rccr5Qh0",
+            "trackUrl": "https://open.spotify.com/track/3Srr3yQyxwF9e9rccr5Qh0",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "TURBOBITCHEN",
       "spotify": {
         "artistId": "7JctiFFVvr16MFk6RnVaDM",
@@ -50702,6 +51283,31 @@
       ]
     },
     {
+      "name": "Vibes By Skylar",
+      "spotify": {
+        "artistId": "6lFFoLUyl4VWtPJvA71UFB",
+        "artistUri": "spotify:artist:6lFFoLUyl4VWtPJvA71UFB",
+        "artistUrl": "https://open.spotify.com/artist/6lFFoLUyl4VWtPJvA71UFB"
+      },
+      "verifiedAt": "2026-12-02T19:39:24.529Z",
+      "tracks": [
+        {
+          "title": "Come On",
+          "isrc": "QT9XP2691258",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27367dee04e94b8c4b0991064d8",
+          "spotify": {
+            "trackUri": "spotify:track:5xkPVfvUCIOFyvy8srEtkB",
+            "trackUrl": "https://open.spotify.com/track/5xkPVfvUCIOFyvy8srEtkB",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Vibroza",
       "spotify": {
         "artistId": "7MnPVZabqOEmpiKWD1nLzu",
@@ -50969,6 +51575,31 @@
           "spotify": {
             "trackUri": "spotify:track:4OVyEkeOrWf8VzewAsZlTP",
             "trackUrl": "https://open.spotify.com/track/4OVyEkeOrWf8VzewAsZlTP",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vioco",
+      "spotify": {
+        "artistId": "5wMuxANbHPtqLMPfKOhRwz",
+        "artistUri": "spotify:artist:5wMuxANbHPtqLMPfKOhRwz",
+        "artistUrl": "https://open.spotify.com/artist/5wMuxANbHPtqLMPfKOhRwz"
+      },
+      "verifiedAt": "2026-12-02T19:54:53.056Z",
+      "tracks": [
+        {
+          "title": "Vertigo",
+          "isrc": "QTA2Q2669740",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27395f707c1d7161f2a95cad522",
+          "spotify": {
+            "trackUri": "spotify:track:6PWT0DmRrLGtnq3aDqXhKs",
+            "trackUrl": "https://open.spotify.com/track/6PWT0DmRrLGtnq3aDqXhKs",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -52290,6 +52921,31 @@
       ]
     },
     {
+      "name": "WreckSignal",
+      "spotify": {
+        "artistId": "20nIUicC8YldfcMn2DZ2LV",
+        "artistUri": "spotify:artist:20nIUicC8YldfcMn2DZ2LV",
+        "artistUrl": "https://open.spotify.com/artist/20nIUicC8YldfcMn2DZ2LV"
+      },
+      "verifiedAt": "2026-12-02T19:38:08.527Z",
+      "tracks": [
+        {
+          "title": "Devil Inside",
+          "isrc": "DEAR42659282",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273d55aa95539fdc7011c6c8103",
+          "spotify": {
+            "trackUri": "spotify:track:3Ax8C3SnnszMZMAW7ArP61",
+            "trackUrl": "https://open.spotify.com/track/3Ax8C3SnnszMZMAW7ArP61",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Wudo Beatz",
       "spotify": {
         "artistId": "6lCiw8tfTl0SRinBUpOPnt",
@@ -53493,6 +54149,45 @@
           "spotify": {
             "trackUri": "spotify:track:4w2ZcGJC3SeS9E2JOIMAt5",
             "trackUrl": "https://open.spotify.com/track/4w2ZcGJC3SeS9E2JOIMAt5",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "ZeroOneZero",
+      "spotify": {
+        "artistId": "7ow7XbY7nHt1mTpKrg06gs",
+        "artistUri": "spotify:artist:7ow7XbY7nHt1mTpKrg06gs",
+        "artistUrl": "https://open.spotify.com/artist/7ow7XbY7nHt1mTpKrg06gs"
+      },
+      "verifiedAt": "2026-12-02T19:36:39.325Z",
+      "tracks": [
+        {
+          "title": "Not on the carpet!",
+          "isrc": "QTAFF2670160",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2730056895018e1854d6b95f7c1",
+          "spotify": {
+            "trackUri": "spotify:track:3qFSKnotWiHWHKPZ06EU0v",
+            "trackUrl": "https://open.spotify.com/track/3qFSKnotWiHWHKPZ06EU0v",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Freak - Radio Edit",
+          "isrc": "QTAEV2634238",
+          "releaseDate": "2026-11-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27338af006539572e51c2368ed2",
+          "spotify": {
+            "trackUri": "spotify:track:3VaxQ4g2X3p9WccKrYhb1W",
+            "trackUrl": "https://open.spotify.com/track/3VaxQ4g2X3p9WccKrYhb1W",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
