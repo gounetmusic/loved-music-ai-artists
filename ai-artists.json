@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2059,
+  "count": 2075,
   "artists": [
     {
       "name": ".aali",
@@ -8258,6 +8258,31 @@
             "albumUri": "spotify:album:7e8dOgmgqA7rN6VmpwbEPj",
             "albumUrl": "https://open.spotify.com/album/7e8dOgmgqA7rN6VmpwbEPj",
             "albumName": "Chasing Fires"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CYB3R1K",
+      "spotify": {
+        "artistId": "3vs9xGOkQ19tqbs6jZpuIf",
+        "artistUri": "spotify:artist:3vs9xGOkQ19tqbs6jZpuIf",
+        "artistUrl": "https://open.spotify.com/artist/3vs9xGOkQ19tqbs6jZpuIf"
+      },
+      "verifiedAt": "2026-12-03T19:35:31.620Z",
+      "tracks": [
+        {
+          "title": "AmaTi Assai",
+          "isrc": "QTAFG2607325",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b07d8f26be659b18e1de4f61",
+          "spotify": {
+            "trackUri": "spotify:track:5Cs9TaQ6kmrqBVfDixh6im",
+            "trackUrl": "https://open.spotify.com/track/5Cs9TaQ6kmrqBVfDixh6im",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -18323,6 +18348,31 @@
       ]
     },
     {
+      "name": "FrankyBL",
+      "spotify": {
+        "artistId": "65BXq0OUpjO5EslmJha06Q",
+        "artistUri": "spotify:artist:65BXq0OUpjO5EslmJha06Q",
+        "artistUrl": "https://open.spotify.com/artist/65BXq0OUpjO5EslmJha06Q"
+      },
+      "verifiedAt": "2026-12-03T19:36:11.274Z",
+      "tracks": [
+        {
+          "title": "ME PREPARER AVANT D'ALLER DANSER",
+          "isrc": "QTAFG2672743",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2734ed12734c0455dc16088d32f",
+          "spotify": {
+            "trackUri": "spotify:track:63fNog4ABJE17uPfmhePZP",
+            "trackUrl": "https://open.spotify.com/track/63fNog4ABJE17uPfmhePZP",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "FreakGirlJ",
       "spotify": {
         "artistId": "3J2hrXzUrRIP6Adj57SRLW",
@@ -18739,6 +18789,31 @@
       ]
     },
     {
+      "name": "Fusion RX",
+      "spotify": {
+        "artistId": "6OEvSemA3HHArOPIgDuisy",
+        "artistUri": "spotify:artist:6OEvSemA3HHArOPIgDuisy",
+        "artistUrl": "https://open.spotify.com/artist/6OEvSemA3HHArOPIgDuisy"
+      },
+      "verifiedAt": "2026-12-03T19:34:05.061Z",
+      "tracks": [
+        {
+          "title": "What the hell is that dance - Rude Version",
+          "isrc": "QTAFD2664876",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273f57ad7c9db7313efd085d402",
+          "spotify": {
+            "trackUri": "spotify:track:1kD3MUnl4ZKtbGpBHwefeq",
+            "trackUrl": "https://open.spotify.com/track/1kD3MUnl4ZKtbGpBHwefeq",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "G D'archis",
       "spotify": {
         "artistId": "4D5CEjbvj1UzzhW0tzNVqe",
@@ -18756,6 +18831,31 @@
           "spotify": {
             "trackUri": "spotify:track:6p6YuGaVpIy6tzhYcHSniK",
             "trackUrl": "https://open.spotify.com/track/6p6YuGaVpIy6tzhYcHSniK",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gabriell Mirannda",
+      "spotify": {
+        "artistId": "6f32gAWsHvFgBcPtMMlTkl",
+        "artistUri": "spotify:artist:6f32gAWsHvFgBcPtMMlTkl",
+        "artistUrl": "https://open.spotify.com/artist/6f32gAWsHvFgBcPtMMlTkl"
+      },
+      "verifiedAt": "2026-12-03T19:35:16.830Z",
+      "tracks": [
+        {
+          "title": "Lightning",
+          "isrc": "QZWDE2638816",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2731f7febbe1e88357e89de57df",
+          "spotify": {
+            "trackUri": "spotify:track:4fZPY2qHtoqnlMPF9sAgy4",
+            "trackUrl": "https://open.spotify.com/track/4fZPY2qHtoqnlMPF9sAgy4",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -19787,6 +19887,31 @@
           "spotify": {
             "trackUri": "spotify:track:44KSyvEekuYB1VjfD3pd2e",
             "trackUrl": "https://open.spotify.com/track/44KSyvEekuYB1VjfD3pd2e",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Groove Riot",
+      "spotify": {
+        "artistId": "2B3qQt7Kh51OJLZ2LNrrjm",
+        "artistUri": "spotify:artist:2B3qQt7Kh51OJLZ2LNrrjm",
+        "artistUrl": "https://open.spotify.com/artist/2B3qQt7Kh51OJLZ2LNrrjm"
+      },
+      "verifiedAt": "2026-12-03T19:31:46.288Z",
+      "tracks": [
+        {
+          "title": "O-Olena",
+          "isrc": "QT6E62621161",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aa86d39e238545ae830095be",
+          "spotify": {
+            "trackUri": "spotify:track:590wv6FN47DrbzC0Os5fbq",
+            "trackUrl": "https://open.spotify.com/track/590wv6FN47DrbzC0Os5fbq",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -24487,6 +24612,31 @@
           "spotify": {
             "trackUri": "spotify:track:5BmEuGUGV2Dc9wBWY8Q2LW",
             "trackUrl": "https://open.spotify.com/track/5BmEuGUGV2Dc9wBWY8Q2LW",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jonas Ice",
+      "spotify": {
+        "artistId": "3BagGWq2vYd38vxKFpABUn",
+        "artistUri": "spotify:artist:3BagGWq2vYd38vxKFpABUn",
+        "artistUrl": "https://open.spotify.com/artist/3BagGWq2vYd38vxKFpABUn"
+      },
+      "verifiedAt": "2026-12-03T19:35:30.916Z",
+      "tracks": [
+        {
+          "title": "Executioner",
+          "isrc": "QTAFC2653868",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c00e289be2b43d2480968d53",
+          "spotify": {
+            "trackUri": "spotify:track:5BzYoXg6JfSjgQC5IpzGfH",
+            "trackUrl": "https://open.spotify.com/track/5BzYoXg6JfSjgQC5IpzGfH",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -31061,6 +31211,56 @@
       ]
     },
     {
+      "name": "Matheus Dias Martins",
+      "spotify": {
+        "artistId": "7EVLx6V39awGv2PYOsE8fj",
+        "artistUri": "spotify:artist:7EVLx6V39awGv2PYOsE8fj",
+        "artistUrl": "https://open.spotify.com/artist/7EVLx6V39awGv2PYOsE8fj"
+      },
+      "verifiedAt": "2026-12-03T19:35:02.582Z",
+      "tracks": [
+        {
+          "title": "Slowly",
+          "isrc": "QZWV32649827",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27393e768457974e49cbf697161",
+          "spotify": {
+            "trackUri": "spotify:track:42u3YXkRt2Ri2pV2EUwvP4",
+            "trackUrl": "https://open.spotify.com/track/42u3YXkRt2Ri2pV2EUwvP4",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "MATHX",
+      "spotify": {
+        "artistId": "55lfBriDEeXLdHuAJNYP9B",
+        "artistUri": "spotify:artist:55lfBriDEeXLdHuAJNYP9B",
+        "artistUrl": "https://open.spotify.com/artist/55lfBriDEeXLdHuAJNYP9B"
+      },
+      "verifiedAt": "2026-12-03T19:34:47.632Z",
+      "tracks": [
+        {
+          "title": "I Run Ahead",
+          "isrc": "CBEYJ2679656",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a44946ba1eedf9acf9349376",
+          "spotify": {
+            "trackUri": "spotify:track:2yF3F9vLzfo45ZlMo9mQQA",
+            "trackUrl": "https://open.spotify.com/track/2yF3F9vLzfo45ZlMo9mQQA",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "MATT -C-A-I-",
       "spotify": {
         "artistId": "53i8ySQzRmROfyjpjawK7k",
@@ -32592,6 +32792,31 @@
       ]
     },
     {
+      "name": "MITUB3R",
+      "spotify": {
+        "artistId": "0KEJL9QQwCgtl2D2UfYtZg",
+        "artistUri": "spotify:artist:0KEJL9QQwCgtl2D2UfYtZg",
+        "artistUrl": "https://open.spotify.com/artist/0KEJL9QQwCgtl2D2UfYtZg"
+      },
+      "verifiedAt": "2026-12-03T19:41:22.880Z",
+      "tracks": [
+        {
+          "title": "Reconfiguración",
+          "isrc": "QTAF92612629",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2730b1e8b67df26c0e2f84aaacc",
+          "spotify": {
+            "trackUri": "spotify:track:5jRilZ2uYyEtxmblceRv09",
+            "trackUrl": "https://open.spotify.com/track/5jRilZ2uYyEtxmblceRv09",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "MiuMiu 92",
       "spotify": {
         "artistId": "7cjzFeqtsv3CrFSRE1PQsT",
@@ -33478,6 +33703,31 @@
           "spotify": {
             "trackUri": "spotify:track:7cBcJwZOPEQJRsMJoHxkwM",
             "trackUrl": "https://open.spotify.com/track/7cBcJwZOPEQJRsMJoHxkwM",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "MrSmp",
+      "spotify": {
+        "artistId": "77O1Q8wYpr0KtnNbJtvWPu",
+        "artistUri": "spotify:artist:77O1Q8wYpr0KtnNbJtvWPu",
+        "artistUrl": "https://open.spotify.com/artist/77O1Q8wYpr0KtnNbJtvWPu"
+      },
+      "verifiedAt": "2026-12-03T21:26:41.992Z",
+      "tracks": [
+        {
+          "title": "Nasakh",
+          "isrc": "DEAR42653557",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2732056e5f081d367c4b5c5a67f",
+          "spotify": {
+            "trackUri": "spotify:track:2nKWLNlDj1s53gc8e9r919",
+            "trackUrl": "https://open.spotify.com/track/2nKWLNlDj1s53gc8e9r919",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -39142,6 +39392,31 @@
       ]
     },
     {
+      "name": "PrettyBoyBeats",
+      "spotify": {
+        "artistId": "7KRRJ7Zvrb6LKgqTD1mfLg",
+        "artistUri": "spotify:artist:7KRRJ7Zvrb6LKgqTD1mfLg",
+        "artistUrl": "https://open.spotify.com/artist/7KRRJ7Zvrb6LKgqTD1mfLg"
+      },
+      "verifiedAt": "2026-12-03T21:31:10.939Z",
+      "tracks": [
+        {
+          "title": "Leaving Las Vegas",
+          "isrc": "QTAF72609224",
+          "releaseDate": "2026-12-01",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737520ee8498ea1a7c59f44017",
+          "spotify": {
+            "trackUri": "spotify:track:6lnNG8KOifduvOYZnztcAq",
+            "trackUrl": "https://open.spotify.com/track/6lnNG8KOifduvOYZnztcAq",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Princess Lala",
       "spotify": {
         "artistId": "2XjDFqIWUGxnQqMsr6gc97",
@@ -44696,6 +44971,31 @@
       ]
     },
     {
+      "name": "Soft Agenda",
+      "spotify": {
+        "artistId": "447bepbhXYhX9Th3MBmtyA",
+        "artistUri": "spotify:artist:447bepbhXYhX9Th3MBmtyA",
+        "artistUrl": "https://open.spotify.com/artist/447bepbhXYhX9Th3MBmtyA"
+      },
+      "verifiedAt": "2026-12-03T19:28:44.655Z",
+      "tracks": [
+        {
+          "title": "Deep Inside (UK Dubstep)",
+          "isrc": "QTAFG2641702",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a5c45dd0c8ea5b72938ef205",
+          "spotify": {
+            "trackUri": "spotify:track:1gmv5JGCsnYXhffjZcg6JB",
+            "trackUrl": "https://open.spotify.com/track/1gmv5JGCsnYXhffjZcg6JB",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Soft Hours",
       "spotify": {
         "artistId": "1aU5w9KlQq7uvFVkG9Y3wv",
@@ -46184,6 +46484,31 @@
       ]
     },
     {
+      "name": "Sunraya",
+      "spotify": {
+        "artistId": "0v7YdoC39fjxbqoFn0Eiaf",
+        "artistUri": "spotify:artist:0v7YdoC39fjxbqoFn0Eiaf",
+        "artistUrl": "https://open.spotify.com/artist/0v7YdoC39fjxbqoFn0Eiaf"
+      },
+      "verifiedAt": "2026-12-03T19:41:38.003Z",
+      "tracks": [
+        {
+          "title": "One More Dance",
+          "isrc": "QTAFF2694920",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273477add2249c40f73bcb946e4",
+          "spotify": {
+            "trackUri": "spotify:track:7g6buARVhZHOOd1rrOgjbW",
+            "trackUrl": "https://open.spotify.com/track/7g6buARVhZHOOd1rrOgjbW",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "sunremo",
       "spotify": {
         "artistId": "0PifXQiTMFvQVmZRu3Skk5",
@@ -47489,6 +47814,31 @@
       ]
     },
     {
+      "name": "Tek Dark Angel",
+      "spotify": {
+        "artistId": "6hP81ZyVmumggjJQSPbtq9",
+        "artistUri": "spotify:artist:6hP81ZyVmumggjJQSPbtq9",
+        "artistUrl": "https://open.spotify.com/artist/6hP81ZyVmumggjJQSPbtq9"
+      },
+      "verifiedAt": "2026-12-03T19:31:30.216Z",
+      "tracks": [
+        {
+          "title": "Echoes of a fallen angel - Radio Edit",
+          "isrc": "CHH212605034",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2737ebf5486cde450e4697472e8",
+          "spotify": {
+            "trackUri": "spotify:track:1uqAH3t3RUsLRPKDRt0NWC",
+            "trackUrl": "https://open.spotify.com/track/1uqAH3t3RUsLRPKDRt0NWC",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Telespargel",
       "spotify": {
         "artistId": "6ECoHHJloWsoLCXrBnzJgn",
@@ -48319,6 +48669,31 @@
             "albumUri": "spotify:album:0x688U4IFb6u6xixzA4W7B",
             "albumUrl": "https://open.spotify.com/album/0x688U4IFb6u6xixzA4W7B",
             "albumName": "Aussie Aussie Aussie"
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Silver Echoes",
+      "spotify": {
+        "artistId": "4xz4JgXacZSmh06JrS8pvn",
+        "artistUri": "spotify:artist:4xz4JgXacZSmh06JrS8pvn",
+        "artistUrl": "https://open.spotify.com/artist/4xz4JgXacZSmh06JrS8pvn"
+      },
+      "verifiedAt": "2026-12-03T19:27:23.086Z",
+      "tracks": [
+        {
+          "title": "15 Minutes of Tranquillity – Silver Echoes",
+          "isrc": "QTAFG2689529",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273669d883f0ffb39f6d1a48475",
+          "spotify": {
+            "trackUri": "spotify:track:0eo9LQNZRGrD1PnoXNLSau",
+            "trackUrl": "https://open.spotify.com/track/0eo9LQNZRGrD1PnoXNLSau",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -49981,6 +50356,31 @@
           "spotify": {
             "trackUri": "spotify:track:04u9Sg3Si4mPllWqbXDReq",
             "trackUrl": "https://open.spotify.com/track/04u9Sg3Si4mPllWqbXDReq",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Twistter Music",
+      "spotify": {
+        "artistId": "5hVQXYZGkvkY0LAkoJujHv",
+        "artistUri": "spotify:artist:5hVQXYZGkvkY0LAkoJujHv",
+        "artistUrl": "https://open.spotify.com/artist/5hVQXYZGkvkY0LAkoJujHv"
+      },
+      "verifiedAt": "2026-12-03T19:41:37.303Z",
+      "tracks": [
+        {
+          "title": "Mae Terra",
+          "isrc": "QTAFG2676383",
+          "releaseDate": "2026-12-02",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27399fa89b313f08f54bd280622",
+          "spotify": {
+            "trackUri": "spotify:track:7BTFUbEgGjUVElTyb9QHeP",
+            "trackUrl": "https://open.spotify.com/track/7BTFUbEgGjUVElTyb9QHeP",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
