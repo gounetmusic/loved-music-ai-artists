@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2154,
+  "count": 2162,
   "artists": [
     {
       "name": ".aali",
@@ -3088,6 +3088,31 @@
           "spotify": {
             "trackUri": "spotify:track:0yX90NPHHztq5aKj84Y3qp",
             "trackUrl": "https://open.spotify.com/track/0yX90NPHHztq5aKj84Y3qp",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Arwil",
+      "spotify": {
+        "artistId": "4QVmLxTNSiimJjbBqgHcRX",
+        "artistUri": "spotify:artist:4QVmLxTNSiimJjbBqgHcRX",
+        "artistUrl": "https://open.spotify.com/artist/4QVmLxTNSiimJjbBqgHcRX"
+      },
+      "verifiedAt": "2026-12-06T20:22:41.586Z",
+      "tracks": [
+        {
+          "title": "LIGHTS",
+          "isrc": "QTAJC2607336",
+          "releaseDate": "2026-12-05",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273725825b4638859938ff158bd",
+          "spotify": {
+            "trackUri": "spotify:track:1FVeTWvdCRQyefG2mb7Z71",
+            "trackUrl": "https://open.spotify.com/track/1FVeTWvdCRQyefG2mb7Z71",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -9165,6 +9190,31 @@
       ]
     },
     {
+      "name": "Dargenton David",
+      "spotify": {
+        "artistId": "36zhsew3YdHqwvS2mei5a6",
+        "artistUri": "spotify:artist:36zhsew3YdHqwvS2mei5a6",
+        "artistUrl": "https://open.spotify.com/artist/36zhsew3YdHqwvS2mei5a6"
+      },
+      "verifiedAt": "2026-12-06T20:24:42.578Z",
+      "tracks": [
+        {
+          "title": "Go home cinématic",
+          "isrc": "QTAJC2676711",
+          "releaseDate": "2026-12-05",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2735c4065964dc8eeffbfc94fff",
+          "spotify": {
+            "trackUri": "spotify:track:2i7llaIQnzljbsYppHlCxc",
+            "trackUrl": "https://open.spotify.com/track/2i7llaIQnzljbsYppHlCxc",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Dark Arps",
       "spotify": {
         "artistId": "4Ngls9FnfolT5fWY5UItwk",
@@ -14169,6 +14219,31 @@
       ]
     },
     {
+      "name": "DJ Zillioneer",
+      "spotify": {
+        "artistId": "1YwJKATaCbM6C69JRbuF6n",
+        "artistUri": "spotify:artist:1YwJKATaCbM6C69JRbuF6n",
+        "artistUrl": "https://open.spotify.com/artist/1YwJKATaCbM6C69JRbuF6n"
+      },
+      "verifiedAt": "2026-12-06T20:33:04.647Z",
+      "tracks": [
+        {
+          "title": "Bodies on Fire - Short Edit",
+          "isrc": "DEAR42678662",
+          "releaseDate": "2026-06-26",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2732f93f8b398b9e4d2916ade25",
+          "spotify": {
+            "trackUri": "spotify:track:2pnz8dFvemqOufX3APavyZ",
+            "trackUrl": "https://open.spotify.com/track/2pnz8dFvemqOufX3APavyZ",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "DJ ZLK DA ZL",
       "spotify": {
         "artistId": "5eBblFc8ZtxQdulbHrpzLh",
@@ -14461,6 +14536,31 @@
           "spotify": {
             "trackUri": "spotify:track:75FGttLZ5tax8rjPX4AV2H",
             "trackUrl": "https://open.spotify.com/track/75FGttLZ5tax8rjPX4AV2H",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "DJ-PTG",
+      "spotify": {
+        "artistId": "28Vm2Vp4wdOUAnssFQcJiA",
+        "artistUri": "spotify:artist:28Vm2Vp4wdOUAnssFQcJiA",
+        "artistUrl": "https://open.spotify.com/artist/28Vm2Vp4wdOUAnssFQcJiA"
+      },
+      "verifiedAt": "2026-12-06T20:28:00.663Z",
+      "tracks": [
+        {
+          "title": "Silent Night",
+          "isrc": "QTAJD2629703",
+          "releaseDate": "2026-12-05",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273525a608df982d114d9fe5dd0",
+          "spotify": {
+            "trackUri": "spotify:track:4SPWypjd60oMqLGyJ5tuqj",
+            "trackUrl": "https://open.spotify.com/track/4SPWypjd60oMqLGyJ5tuqj",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -18604,6 +18704,31 @@
           "spotify": {
             "trackUri": "spotify:track:7hjYbG7V4Z6QDxaXkpuz3W",
             "trackUrl": "https://open.spotify.com/track/7hjYbG7V4Z6QDxaXkpuz3W",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fluent Frequencies",
+      "spotify": {
+        "artistId": "3ktU5imqw8rxdaFrEph9pu",
+        "artistUri": "spotify:artist:3ktU5imqw8rxdaFrEph9pu",
+        "artistUrl": "https://open.spotify.com/artist/3ktU5imqw8rxdaFrEph9pu"
+      },
+      "verifiedAt": "2026-12-06T20:21:34.088Z",
+      "tracks": [
+        {
+          "title": "12 DAYS",
+          "isrc": "QTAJD2657504",
+          "releaseDate": "2026-12-05",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27375ecd78e4c63b840a4d862e3",
+          "spotify": {
+            "trackUri": "spotify:track:4Cd11kkcrFt8o3c0z4ecdZ",
+            "trackUrl": "https://open.spotify.com/track/4Cd11kkcrFt8o3c0z4ecdZ",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -23998,6 +24123,31 @@
             "albumUri": null,
             "albumUrl": null,
             "albumName": "Senorita"
+          }
+        }
+      ]
+    },
+    {
+      "name": "JANAR DRUM & BASS",
+      "spotify": {
+        "artistId": "67h3Pl76OjpUPyBlUIdDDH",
+        "artistUri": "spotify:artist:67h3Pl76OjpUPyBlUIdDDH",
+        "artistUrl": "https://open.spotify.com/artist/67h3Pl76OjpUPyBlUIdDDH"
+      },
+      "verifiedAt": "2026-12-06T20:19:25.602Z",
+      "tracks": [
+        {
+          "title": "JINGLE BELLS",
+          "isrc": "QTAFG2614569",
+          "releaseDate": "2026-12-05",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27344f6d55c2142cf6ca6777d8b",
+          "spotify": {
+            "trackUri": "spotify:track:0AJjqlTPsxzHReV1wgWRnd",
+            "trackUrl": "https://open.spotify.com/track/0AJjqlTPsxzHReV1wgWRnd",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -43599,6 +43749,31 @@
       ]
     },
     {
+      "name": "ROXZILLA MARSHAN RECORDINGS",
+      "spotify": {
+        "artistId": "4UvJG98eGhib17kjUbheb1",
+        "artistUri": "spotify:artist:4UvJG98eGhib17kjUbheb1",
+        "artistUrl": "https://open.spotify.com/artist/4UvJG98eGhib17kjUbheb1"
+      },
+      "verifiedAt": "2026-12-06T20:22:14.358Z",
+      "tracks": [
+        {
+          "title": "BLINK OF AN EYE",
+          "isrc": "QTAJD2665590",
+          "releaseDate": "2026-12-05",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273d5dc72e39b1f88f9ff4df8dd",
+          "spotify": {
+            "trackUri": "spotify:track:7i5V0HpirEHNLktwXo8hQt",
+            "trackUrl": "https://open.spotify.com/track/7i5V0HpirEHNLktwXo8hQt",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Roy Garza",
       "spotify": {
         "artistId": "3nd65IEHpFEEJC5eocrk88",
@@ -47258,6 +47433,45 @@
             "albumUri": "spotify:album:7taBwzlw6B9Ts1vPckTRXF",
             "albumUrl": "https://open.spotify.com/album/7taBwzlw6B9Ts1vPckTRXF",
             "albumName": "Radici"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SPLITR",
+      "spotify": {
+        "artistId": "6rEqiRc6FsAOyOa23hTmna",
+        "artistUri": "spotify:artist:6rEqiRc6FsAOyOa23hTmna",
+        "artistUrl": "https://open.spotify.com/artist/6rEqiRc6FsAOyOa23hTmna"
+      },
+      "verifiedAt": "2026-12-06T20:31:00.451Z",
+      "tracks": [
+        {
+          "title": "Bring It Down",
+          "isrc": "DEH742625984",
+          "releaseDate": "2026-11-20",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737c367318c5f3afc5f796cf00",
+          "spotify": {
+            "trackUri": "spotify:track:2utbb0oghX0SESrDIIMznp",
+            "trackUrl": "https://open.spotify.com/track/2utbb0oghX0SESrDIIMznp",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Pressure Line",
+          "isrc": "DEH742625951",
+          "releaseDate": "2026-11-06",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c2253bfa1c4a4eb994c9f36b",
+          "spotify": {
+            "trackUri": "spotify:track:7ID63x9KHkIDugTZwXMaIG",
+            "trackUrl": "https://open.spotify.com/track/7ID63x9KHkIDugTZwXMaIG",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
