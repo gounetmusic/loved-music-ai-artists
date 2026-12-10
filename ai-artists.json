@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2213,
+  "count": 2222,
   "artists": [
     {
       "name": ".aali",
@@ -3768,6 +3768,45 @@
           "spotify": {
             "trackUri": "spotify:track:3qXR2GeZacAoEiBPzzYv8f",
             "trackUrl": "https://open.spotify.com/track/3qXR2GeZacAoEiBPzzYv8f",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "AudioGain",
+      "spotify": {
+        "artistId": "5aTvIDB0JfDJobLpfvvMx7",
+        "artistUri": "spotify:artist:5aTvIDB0JfDJobLpfvvMx7",
+        "artistUrl": "https://open.spotify.com/artist/5aTvIDB0JfDJobLpfvvMx7"
+      },
+      "verifiedAt": "2026-12-09T19:22:19.645Z",
+      "tracks": [
+        {
+          "title": "Bassline Tax",
+          "isrc": "QTAJF2623748",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2736d475734f68dcec9533f44a6",
+          "spotify": {
+            "trackUri": "spotify:track:0DqXwTd2wvrTCUwcrNlJDP",
+            "trackUrl": "https://open.spotify.com/track/0DqXwTd2wvrTCUwcrNlJDP",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Beyond the Horizon",
+          "isrc": "QTAJF2646565",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2733aa068d42200e9ec87bed82b",
+          "spotify": {
+            "trackUri": "spotify:track:4Yl0PMHZHj7qk195BnTWRF",
+            "trackUrl": "https://open.spotify.com/track/4Yl0PMHZHj7qk195BnTWRF",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -7903,6 +7942,31 @@
           "spotify": {
             "trackUri": "spotify:track:3O9M8pgcnwmEhrPfAbQFBy",
             "trackUrl": "https://open.spotify.com/track/3O9M8pgcnwmEhrPfAbQFBy",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Coastal Shark Tooth Club",
+      "spotify": {
+        "artistId": "13vYbwQHSE1sZxhO4vMVLf",
+        "artistUri": "spotify:artist:13vYbwQHSE1sZxhO4vMVLf",
+        "artistUrl": "https://open.spotify.com/artist/13vYbwQHSE1sZxhO4vMVLf"
+      },
+      "verifiedAt": "2026-12-09T19:26:00.615Z",
+      "tracks": [
+        {
+          "title": "LOOK WHAT I FOUND TODAY",
+          "isrc": "QTAJF2687722",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27309ab85ad2a86c63b438ebdab",
+          "spotify": {
+            "trackUri": "spotify:track:0WuehH77QlHuKzfotuNQGm",
+            "trackUrl": "https://open.spotify.com/track/0WuehH77QlHuKzfotuNQGm",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -23626,6 +23690,31 @@
       ]
     },
     {
+      "name": "Ireneusz Bukrabo",
+      "spotify": {
+        "artistId": "0xpLExYadIj0pQ5HxLjnZv",
+        "artistUri": "spotify:artist:0xpLExYadIj0pQ5HxLjnZv",
+        "artistUrl": "https://open.spotify.com/artist/0xpLExYadIj0pQ5HxLjnZv"
+      },
+      "verifiedAt": "2026-12-09T19:30:38.609Z",
+      "tracks": [
+        {
+          "title": "Dziękuję",
+          "isrc": "QTAJF2660075",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2737e3e5a7a36b54498efc738d9",
+          "spotify": {
+            "trackUri": "spotify:track:7pu3xApddXtDEBVXGpUGjC",
+            "trackUrl": "https://open.spotify.com/track/7pu3xApddXtDEBVXGpUGjC",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Iris Frost",
       "spotify": {
         "artistId": "6ipYAW6OMfFfAh1ZrtpZi5",
@@ -24571,6 +24660,31 @@
           "spotify": {
             "trackUri": "spotify:track:0ITuw2UF9iagAzXvRbNVFN",
             "trackUrl": "https://open.spotify.com/track/0ITuw2UF9iagAzXvRbNVFN",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jake Nova",
+      "spotify": {
+        "artistId": "1KK1WdseF8fEkAmvu3Xjrw",
+        "artistUri": "spotify:artist:1KK1WdseF8fEkAmvu3Xjrw",
+        "artistUrl": "https://open.spotify.com/artist/1KK1WdseF8fEkAmvu3Xjrw"
+      },
+      "verifiedAt": "2026-12-09T19:23:01.556Z",
+      "tracks": [
+        {
+          "title": "Let Me Go",
+          "isrc": "QTAFF2683555",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b11278f2ba91629f0ee5e3df",
+          "spotify": {
+            "trackUri": "spotify:track:78wJGx1Ixrwi4xai6rNUmI",
+            "trackUrl": "https://open.spotify.com/track/78wJGx1Ixrwi4xai6rNUmI",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -27415,6 +27529,31 @@
           "spotify": {
             "trackUri": "spotify:track:6wCPv9HzTd74ZKS2uHxnWb",
             "trackUrl": "https://open.spotify.com/track/6wCPv9HzTd74ZKS2uHxnWb",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kalmasonique",
+      "spotify": {
+        "artistId": "64FSJKUHODjXQUldu5SfDw",
+        "artistUri": "spotify:artist:64FSJKUHODjXQUldu5SfDw",
+        "artistUrl": "https://open.spotify.com/artist/64FSJKUHODjXQUldu5SfDw"
+      },
+      "verifiedAt": "2026-12-09T19:22:18.154Z",
+      "tracks": [
+        {
+          "title": "AURORA",
+          "isrc": "QTA7W2625813",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c98d6b1c132ec273b0e6da3d",
+          "spotify": {
+            "trackUri": "spotify:track:7BOfCvPopOchTxcaCgT5aV",
+            "trackUrl": "https://open.spotify.com/track/7BOfCvPopOchTxcaCgT5aV",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -31025,6 +31164,31 @@
           "spotify": {
             "trackUri": "spotify:track:1M59y8TnemVG2RWcA3y2DX",
             "trackUrl": "https://open.spotify.com/track/1M59y8TnemVG2RWcA3y2DX",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lord Lipco",
+      "spotify": {
+        "artistId": "5dV04F9pbSu826NaXp47yw",
+        "artistUri": "spotify:artist:5dV04F9pbSu826NaXp47yw",
+        "artistUrl": "https://open.spotify.com/artist/5dV04F9pbSu826NaXp47yw"
+      },
+      "verifiedAt": "2026-12-09T19:22:18.929Z",
+      "tracks": [
+        {
+          "title": "Lil Lipco",
+          "isrc": "QTAJE2683500",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2733444d2211ae627fa942b5d88",
+          "spotify": {
+            "trackUri": "spotify:track:7F2T6QzS7CO2LwlgCzIJPL",
+            "trackUrl": "https://open.spotify.com/track/7F2T6QzS7CO2LwlgCzIJPL",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -35034,6 +35198,31 @@
       ]
     },
     {
+      "name": "Mizizi Msitu",
+      "spotify": {
+        "artistId": "1rgjsVRGgfqN4oT5qVAAX2",
+        "artistUri": "spotify:artist:1rgjsVRGgfqN4oT5qVAAX2",
+        "artistUrl": "https://open.spotify.com/artist/1rgjsVRGgfqN4oT5qVAAX2"
+      },
+      "verifiedAt": "2026-12-09T19:23:00.817Z",
+      "tracks": [
+        {
+          "title": "Ardhi Yetu (Notre Terre)",
+          "isrc": "QTAFE2627057",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273b08b3daceba32296956ce85a",
+          "spotify": {
+            "trackUri": "spotify:track:5kiBRe49uJGQjHgKDhyOud",
+            "trackUrl": "https://open.spotify.com/track/5kiBRe49uJGQjHgKDhyOud",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "MJNIA",
       "spotify": {
         "artistId": "1xyIXUTWTmXAH7kFQrYPNh",
@@ -38796,6 +38985,31 @@
           "spotify": {
             "trackUri": "spotify:track:41lEqdUDACzQdR6hu6ts0Q",
             "trackUrl": "https://open.spotify.com/track/41lEqdUDACzQdR6hu6ts0Q",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Oara",
+      "spotify": {
+        "artistId": "5uaJDIFb8X5bujejyKTRKb",
+        "artistUri": "spotify:artist:5uaJDIFb8X5bujejyKTRKb",
+        "artistUrl": "https://open.spotify.com/artist/5uaJDIFb8X5bujejyKTRKb"
+      },
+      "verifiedAt": "2026-12-09T19:29:09.806Z",
+      "tracks": [
+        {
+          "title": "december, remember",
+          "isrc": "QTAF72651159",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273932130589d2c2a1e60f55976",
+          "spotify": {
+            "trackUri": "spotify:track:6EENwQ6Sgvq4RgBqWzhIJo",
+            "trackUrl": "https://open.spotify.com/track/6EENwQ6Sgvq4RgBqWzhIJo",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -56384,6 +56598,31 @@
             "albumUri": "spotify:album:7HHaYPbbt5uwbGSARg7zHj",
             "albumUrl": "https://open.spotify.com/album/7HHaYPbbt5uwbGSARg7zHj",
             "albumName": "In The House of Quiet Things"
+          }
+        }
+      ]
+    },
+    {
+      "name": "WESCO.",
+      "spotify": {
+        "artistId": "1weOyt1E6dDV8tCgtdt8aI",
+        "artistUri": "spotify:artist:1weOyt1E6dDV8tCgtdt8aI",
+        "artistUrl": "https://open.spotify.com/artist/1weOyt1E6dDV8tCgtdt8aI"
+      },
+      "verifiedAt": "2026-12-09T19:22:46.886Z",
+      "tracks": [
+        {
+          "title": "somewhere else",
+          "isrc": "QTAJF2696141",
+          "releaseDate": "2026-12-08",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27365477b53a7b9024af383b64c",
+          "spotify": {
+            "trackUri": "spotify:track:2U7TXo9gp3TCDgrAA1nyUt",
+            "trackUrl": "https://open.spotify.com/track/2U7TXo9gp3TCDgrAA1nyUt",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
