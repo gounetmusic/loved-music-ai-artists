@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2222,
+  "count": 2229,
   "artists": [
     {
       "name": ".aali",
@@ -3985,6 +3985,31 @@
             "albumUri": "spotify:album:4jjwrKnfRX7rR7GlTVbHwP",
             "albumUrl": "https://open.spotify.com/album/4jjwrKnfRX7rR7GlTVbHwP",
             "albumName": "Ethereal Current"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Auraya Global",
+      "spotify": {
+        "artistId": "7fwGFkGm69Mpy5QYVI9thC",
+        "artistUri": "spotify:artist:7fwGFkGm69Mpy5QYVI9thC",
+        "artistUrl": "https://open.spotify.com/artist/7fwGFkGm69Mpy5QYVI9thC"
+      },
+      "verifiedAt": "2026-12-11T19:34:42.990Z",
+      "tracks": [
+        {
+          "title": "The floating mists of amazon",
+          "isrc": "QTAJG2676665",
+          "releaseDate": "2026-12-10",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273260febf362ea10774d028648",
+          "spotify": {
+            "trackUri": "spotify:track:5h1miq35GrIFDqYdaPthbm",
+            "trackUrl": "https://open.spotify.com/track/5h1miq35GrIFDqYdaPthbm",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -16055,6 +16080,31 @@
       ]
     },
     {
+      "name": "Dr. Galin Ganchev",
+      "spotify": {
+        "artistId": "4gx0yHKmycLDDeycrU5aeA",
+        "artistUri": "spotify:artist:4gx0yHKmycLDDeycrU5aeA",
+        "artistUrl": "https://open.spotify.com/artist/4gx0yHKmycLDDeycrU5aeA"
+      },
+      "verifiedAt": "2026-12-11T19:55:40.568Z",
+      "tracks": [
+        {
+          "title": "My Surgical Coffee - Trance Mix",
+          "isrc": "DEAR42651834",
+          "releaseDate": "2026-12-10",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27337314ca480f296fd571c5dd6",
+          "spotify": {
+            "trackUri": "spotify:track:7Ip2KXbhaFQM5ZmwGwdmJe",
+            "trackUrl": "https://open.spotify.com/track/7Ip2KXbhaFQM5ZmwGwdmJe",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Dr1p Music",
       "spotify": {
         "artistId": "0M7QBp7XGabcVdxuOOuMC8",
@@ -20526,6 +20576,31 @@
             "albumUri": "spotify:album:5qv6FaG2bpDLuJuboIf7Cq",
             "albumUrl": "https://open.spotify.com/album/5qv6FaG2bpDLuJuboIf7Cq",
             "albumName": "Vanta Pulse"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gerald Martinez",
+      "spotify": {
+        "artistId": "1eTL2pGQhoONA49mqppugI",
+        "artistUri": "spotify:artist:1eTL2pGQhoONA49mqppugI",
+        "artistUrl": "https://open.spotify.com/artist/1eTL2pGQhoONA49mqppugI"
+      },
+      "verifiedAt": "2026-12-11T19:47:46.836Z",
+      "tracks": [
+        {
+          "title": "Let Yourself Go",
+          "isrc": "QTAJF2622054",
+          "releaseDate": "2026-12-10",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2735dc8fecd0c2bf82a7b2d3e06",
+          "spotify": {
+            "trackUri": "spotify:track:6tlIWLxg6hErUysNQJXQGq",
+            "trackUrl": "https://open.spotify.com/track/6tlIWLxg6hErUysNQJXQGq",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -31659,6 +31734,31 @@
       ]
     },
     {
+      "name": "LUMIKA",
+      "spotify": {
+        "artistId": "66DG60ZEbCEqEpHuEeMu88",
+        "artistUri": "spotify:artist:66DG60ZEbCEqEpHuEeMu88",
+        "artistUrl": "https://open.spotify.com/artist/66DG60ZEbCEqEpHuEeMu88"
+      },
+      "verifiedAt": "2026-12-11T19:36:51.851Z",
+      "tracks": [
+        {
+          "title": "After you",
+          "isrc": "PLH492618272",
+          "releaseDate": "2026-12-10",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273383257a5b9e389d988d6ee57",
+          "spotify": {
+            "trackUri": "spotify:track:4QWwqFMOFXENgflU4PBJK0",
+            "trackUrl": "https://open.spotify.com/track/4QWwqFMOFXENgflU4PBJK0",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Lumina Sunshine",
       "spotify": {
         "artistId": "2JRiHDf5n0cnLm7P0HzAzD",
@@ -32426,6 +32526,31 @@
           "spotify": {
             "trackUri": "spotify:track:2mtVlItWCTNcoirfmnAnmP",
             "trackUrl": "https://open.spotify.com/track/2mtVlItWCTNcoirfmnAnmP",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mañana Silva",
+      "spotify": {
+        "artistId": "0s11pqIyz2cwYlhAUir9tg",
+        "artistUri": "spotify:artist:0s11pqIyz2cwYlhAUir9tg",
+        "artistUrl": "https://open.spotify.com/artist/0s11pqIyz2cwYlhAUir9tg"
+      },
+      "verifiedAt": "2026-12-11T19:47:05.028Z",
+      "tracks": [
+        {
+          "title": "Berlin Lin Lin (Remaster)",
+          "isrc": "QTAJG2663269",
+          "releaseDate": "2026-12-10",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273602d14189928173fe8971ecd",
+          "spotify": {
+            "trackUri": "spotify:track:6jKsMRzpisjbPmKBA5ABDb",
+            "trackUrl": "https://open.spotify.com/track/6jKsMRzpisjbPmKBA5ABDb",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -51941,6 +52066,31 @@
       ]
     },
     {
+      "name": "The Pinkie Ring King",
+      "spotify": {
+        "artistId": "5FVqzzGFXyxrdH9byGMd8P",
+        "artistUri": "spotify:artist:5FVqzzGFXyxrdH9byGMd8P",
+        "artistUrl": "https://open.spotify.com/artist/5FVqzzGFXyxrdH9byGMd8P"
+      },
+      "verifiedAt": "2026-12-11T19:49:10.235Z",
+      "tracks": [
+        {
+          "title": "WE'RE DANGEROUS",
+          "isrc": "QTAJH2608560",
+          "releaseDate": "2026-12-10",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27374ffeb84cce7d53ae7e73fcb",
+          "spotify": {
+            "trackUri": "spotify:track:0c1I1nhatKbJO8UKjpIF9E",
+            "trackUrl": "https://open.spotify.com/track/0c1I1nhatKbJO8UKjpIF9E",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "The Pirx",
       "spotify": {
         "artistId": "3o6wJqVxTuXPHkmLaBOg7I",
@@ -54104,6 +54254,31 @@
             "albumUri": "spotify:album:2Co16KyKbDZ7klNK5SGoOq",
             "albumUrl": "https://open.spotify.com/album/2Co16KyKbDZ7klNK5SGoOq",
             "albumName": "Scarlet Epoch"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Umma",
+      "spotify": {
+        "artistId": "4Sd9MBHpIe0H2PDlJeJic4",
+        "artistUri": "spotify:artist:4Sd9MBHpIe0H2PDlJeJic4",
+        "artistUrl": "https://open.spotify.com/artist/4Sd9MBHpIe0H2PDlJeJic4"
+      },
+      "verifiedAt": "2026-12-11T19:34:58.306Z",
+      "tracks": [
+        {
+          "title": "Neon Silence",
+          "isrc": "QTAJH2624074",
+          "releaseDate": "2026-12-10",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273396aff393dfe28e63bbcb95c",
+          "spotify": {
+            "trackUri": "spotify:track:7vYS5svkhcDNt8xcraT9Ad",
+            "trackUrl": "https://open.spotify.com/track/7vYS5svkhcDNt8xcraT9Ad",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
