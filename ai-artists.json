@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2229,
+  "count": 2230,
   "artists": [
     {
       "name": ".aali",
@@ -49533,6 +49533,31 @@
           "spotify": {
             "trackUri": "spotify:track:0QCI9Jhp03Y4JPeXqa9F8J",
             "trackUrl": "https://open.spotify.com/track/0QCI9Jhp03Y4JPeXqa9F8J",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Stoned Goose",
+      "spotify": {
+        "artistId": "1gBgUoauD3GDf3fuD65OSz",
+        "artistUri": "spotify:artist:1gBgUoauD3GDf3fuD65OSz",
+        "artistUrl": "https://open.spotify.com/artist/1gBgUoauD3GDf3fuD65OSz"
+      },
+      "verifiedAt": "2026-12-12T09:36:54.163Z",
+      "tracks": [
+        {
+          "title": "Could've Been Gold",
+          "isrc": "QTAJG2686391",
+          "releaseDate": "2026-12-10",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b5873426ef6b0c68d571bba6",
+          "spotify": {
+            "trackUri": "spotify:track:6lp9BrTjzU0ALVBI9yr95s",
+            "trackUrl": "https://open.spotify.com/track/6lp9BrTjzU0ALVBI9yr95s",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
