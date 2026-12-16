@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2313,
+  "count": 2316,
   "artists": [
     {
       "name": ".aali",
@@ -21851,6 +21851,45 @@
       ]
     },
     {
+      "name": "GLF",
+      "spotify": {
+        "artistId": "4yJq04YAVkTRLyxBbcqBeu",
+        "artistUri": "spotify:artist:4yJq04YAVkTRLyxBbcqBeu",
+        "artistUrl": "https://open.spotify.com/artist/4yJq04YAVkTRLyxBbcqBeu"
+      },
+      "verifiedAt": "2026-12-16T08:47:40.733Z",
+      "tracks": [
+        {
+          "title": "Quiet Room",
+          "isrc": "DEH742630726",
+          "releaseDate": "2026-12-14",
+          "popularity": 0,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27335016eff20037e4a5dc95fc8",
+          "spotify": {
+            "trackUri": "spotify:track:0nhKErZSIaOFLrjJX0lX6L",
+            "trackUrl": "https://open.spotify.com/track/0nhKErZSIaOFLrjJX0lX6L",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Two Things",
+          "isrc": "DEH742630537",
+          "releaseDate": "2026-12-11",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273c69499d987ade66a46a7cca5",
+          "spotify": {
+            "trackUri": "spotify:track:1IDm9VvKYG4sqpxlVWJXoA",
+            "trackUrl": "https://open.spotify.com/track/1IDm9VvKYG4sqpxlVWJXoA",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Glitzerqueen67",
       "spotify": {
         "artistId": "5OzK9WavCtxg6Y7RlOYdcX",
@@ -40162,6 +40201,31 @@
       ]
     },
     {
+      "name": "NoPlanWhatIDo",
+      "spotify": {
+        "artistId": "19Q40uhytGJqh0kiZyeORA",
+        "artistUri": "spotify:artist:19Q40uhytGJqh0kiZyeORA",
+        "artistUrl": "https://open.spotify.com/artist/19Q40uhytGJqh0kiZyeORA"
+      },
+      "verifiedAt": "2026-12-16T08:47:55.362Z",
+      "tracks": [
+        {
+          "title": "All Night",
+          "isrc": "QT66G2601313",
+          "releaseDate": "2026-12-14",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27335c0fcd242fabf43f456d1da",
+          "spotify": {
+            "trackUri": "spotify:track:45rjV8SP3IiXRlkB9UKW8j",
+            "trackUrl": "https://open.spotify.com/track/45rjV8SP3IiXRlkB9UKW8j",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Nordic Wave",
       "spotify": {
         "artistId": "15raYQvtrFNaEQvzPIIHdr",
@@ -56683,6 +56747,73 @@
           "spotify": {
             "trackUri": "spotify:track:0xTRJJ8G6PpNsLuRpaCVsd",
             "trackUrl": "https://open.spotify.com/track/0xTRJJ8G6PpNsLuRpaCVsd",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Usbjays",
+      "spotify": {
+        "artistId": "6s3aiMUvbvAF9ddapcsx5J",
+        "artistUri": "spotify:artist:6s3aiMUvbvAF9ddapcsx5J",
+        "artistUrl": "https://open.spotify.com/artist/6s3aiMUvbvAF9ddapcsx5J"
+      },
+      "verifiedAt": "2026-12-16T08:48:08.984Z",
+      "tracks": [
+        {
+          "title": "The Iron Pulse",
+          "isrc": "QZWV32670989",
+          "releaseDate": "2026-12-14",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27363cb944ac0802bed529f7ed8",
+          "spotify": {
+            "trackUri": "spotify:track:7L28vuPeAgX2SWlrrbMpMR",
+            "trackUrl": "https://open.spotify.com/track/7L28vuPeAgX2SWlrrbMpMR",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Wash The World Away",
+          "isrc": "QZWV32653337",
+          "releaseDate": "2026-12-13",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2734771761e42fabfa11a5cd7bf",
+          "spotify": {
+            "trackUri": "spotify:track:3tAhxLab8OFnpI9eDr2h7m",
+            "trackUrl": "https://open.spotify.com/track/3tAhxLab8OFnpI9eDr2h7m",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Siempre A Mi Lado",
+          "isrc": "QZWV32644445",
+          "releaseDate": "2026-12-06",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273fc044f215886154fe21159d0",
+          "spotify": {
+            "trackUri": "spotify:track:7CY5VhGQTpM01oNcMsb6JD",
+            "trackUrl": "https://open.spotify.com/track/7CY5VhGQTpM01oNcMsb6JD",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Corrosive",
+          "isrc": "QZWV32622328",
+          "releaseDate": "2026-11-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2739479a98da30b2fb48a03c211",
+          "spotify": {
+            "trackUri": "spotify:track:19D2kF7oJpuDUBotnZXy1i",
+            "trackUrl": "https://open.spotify.com/track/19D2kF7oJpuDUBotnZXy1i",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
