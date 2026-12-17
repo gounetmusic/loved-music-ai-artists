@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2316,
+  "count": 2318,
   "artists": [
     {
       "name": ".aali",
@@ -1302,6 +1302,31 @@
           "spotify": {
             "trackUri": "spotify:track:35h6GyilywuT3EBWWWm6Ie",
             "trackUrl": "https://open.spotify.com/track/35h6GyilywuT3EBWWWm6Ie",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Alejandro chacon",
+      "spotify": {
+        "artistId": "4CpN3kreCRQYCLa4bGwMUE",
+        "artistUri": "spotify:artist:4CpN3kreCRQYCLa4bGwMUE",
+        "artistUrl": "https://open.spotify.com/artist/4CpN3kreCRQYCLa4bGwMUE"
+      },
+      "verifiedAt": "2026-12-16T19:46:40.127Z",
+      "tracks": [
+        {
+          "title": "Conocidos en la calle",
+          "isrc": "QTAJE2683750",
+          "releaseDate": "2026-12-15",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27300aa7ae46239724fb852a6b1",
+          "spotify": {
+            "trackUri": "spotify:track:0vK3PguUL4y3IXzcQBTH5P",
+            "trackUrl": "https://open.spotify.com/track/0vK3PguUL4y3IXzcQBTH5P",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -60018,6 +60043,31 @@
             "albumUri": "spotify:album:4jDbHNreudKeiwwGixQgvx",
             "albumUrl": "https://open.spotify.com/album/4jDbHNreudKeiwwGixQgvx",
             "albumName": "MELANCOLIA"
+          }
+        }
+      ]
+    },
+    {
+      "name": "YUNA NOVA",
+      "spotify": {
+        "artistId": "1oCj28JUUgbXQVWJItv3D3",
+        "artistUri": "spotify:artist:1oCj28JUUgbXQVWJItv3D3",
+        "artistUrl": "https://open.spotify.com/artist/1oCj28JUUgbXQVWJItv3D3"
+      },
+      "verifiedAt": "2026-12-16T19:41:35.632Z",
+      "tracks": [
+        {
+          "title": "Grow up, Man! Tech House",
+          "isrc": "QTAJG2620357",
+          "releaseDate": "2026-12-15",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27378197321009ae6c4e1fc4f73",
+          "spotify": {
+            "trackUri": "spotify:track:7q8VHlBtqy1RpwTpgx5NRA",
+            "trackUrl": "https://open.spotify.com/track/7q8VHlBtqy1RpwTpgx5NRA",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
