@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2318,
+  "count": 2327,
   "artists": [
     {
       "name": ".aali",
@@ -16894,6 +16894,31 @@
       ]
     },
     {
+      "name": "Dual Power",
+      "spotify": {
+        "artistId": "1HmkWo570UmNmcB4fwKyxY",
+        "artistUri": "spotify:artist:1HmkWo570UmNmcB4fwKyxY",
+        "artistUrl": "https://open.spotify.com/artist/1HmkWo570UmNmcB4fwKyxY"
+      },
+      "verifiedAt": "2026-12-17T19:50:44.855Z",
+      "tracks": [
+        {
+          "title": "Bright Day",
+          "isrc": "BGA472650169",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b699f91c0dacbaa7f1c1dc1c",
+          "spotify": {
+            "trackUri": "spotify:track:6niE3xLgDxCGRs78vftvho",
+            "trackUrl": "https://open.spotify.com/track/6niE3xLgDxCGRs78vftvho",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Dub Ensemble",
       "spotify": {
         "artistId": "2R3EF49MuIrB3j9zKihOph",
@@ -18943,6 +18968,31 @@
       ]
     },
     {
+      "name": "Eric Order",
+      "spotify": {
+        "artistId": "2lsLygSVXqBaAaE4qJj22i",
+        "artistUri": "spotify:artist:2lsLygSVXqBaAaE4qJj22i",
+        "artistUrl": "https://open.spotify.com/artist/2lsLygSVXqBaAaE4qJj22i"
+      },
+      "verifiedAt": "2026-12-17T19:41:02.593Z",
+      "tracks": [
+        {
+          "title": "CLOSE YOUR EYES",
+          "isrc": "QTAJJ2616296",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27322da5f0eef5b5b148e67b15a",
+          "spotify": {
+            "trackUri": "spotify:track:1v8pFNn7mW7ZrENGpEe3t6",
+            "trackUrl": "https://open.spotify.com/track/1v8pFNn7mW7ZrENGpEe3t6",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Erik wolf",
       "spotify": {
         "artistId": "3RT4hLNF6Uqbpx2Fy10OKd",
@@ -20704,6 +20754,59 @@
       ]
     },
     {
+      "name": "FRD KRD",
+      "spotify": {
+        "artistId": "230c48QLzczMaNXM28xx2O",
+        "artistUri": "spotify:artist:230c48QLzczMaNXM28xx2O",
+        "artistUrl": "https://open.spotify.com/artist/230c48QLzczMaNXM28xx2O"
+      },
+      "verifiedAt": "2026-12-17T19:38:53.334Z",
+      "tracks": [
+        {
+          "title": "PAIN",
+          "isrc": "DEAR42652378",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736e835f3e432bc7e08d2d3dc3",
+          "spotify": {
+            "trackUri": "spotify:track:6v3T5NvXxuXEGonG4Mht6U",
+            "trackUrl": "https://open.spotify.com/track/6v3T5NvXxuXEGonG4Mht6U",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "LUX ET UMBRA",
+          "isrc": "DEAR42652382",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736e835f3e432bc7e08d2d3dc3",
+          "spotify": {
+            "trackUri": "spotify:track:2cjtpGJQvtZup52EZIRNZa",
+            "trackUrl": "https://open.spotify.com/track/2cjtpGJQvtZup52EZIRNZa",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "MEA ULTIMA",
+          "isrc": "DEAR42652320",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2736e835f3e432bc7e08d2d3dc3",
+          "spotify": {
+            "trackUri": "spotify:track:5dqwzLFuqimF8uCvUoNncE",
+            "trackUrl": "https://open.spotify.com/track/5dqwzLFuqimF8uCvUoNncE",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "FreakGirlJ",
       "spotify": {
         "artistId": "3J2hrXzUrRIP6Adj57SRLW",
@@ -21315,6 +21418,59 @@
             "albumUri": "spotify:album:3JAXC8BqzgWO2kk9X6rN5D",
             "albumUrl": "https://open.spotify.com/album/3JAXC8BqzgWO2kk9X6rN5D",
             "albumName": "trust me"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GAYANT",
+      "spotify": {
+        "artistId": "5qfJnDlytEubSYQ5WRX4gM",
+        "artistUri": "spotify:artist:5qfJnDlytEubSYQ5WRX4gM",
+        "artistUrl": "https://open.spotify.com/artist/5qfJnDlytEubSYQ5WRX4gM"
+      },
+      "verifiedAt": "2026-12-17T19:38:53.334Z",
+      "tracks": [
+        {
+          "title": "PAIN",
+          "isrc": "DEAR42652378",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736e835f3e432bc7e08d2d3dc3",
+          "spotify": {
+            "trackUri": "spotify:track:6v3T5NvXxuXEGonG4Mht6U",
+            "trackUrl": "https://open.spotify.com/track/6v3T5NvXxuXEGonG4Mht6U",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "LUX ET UMBRA",
+          "isrc": "DEAR42652382",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736e835f3e432bc7e08d2d3dc3",
+          "spotify": {
+            "trackUri": "spotify:track:2cjtpGJQvtZup52EZIRNZa",
+            "trackUrl": "https://open.spotify.com/track/2cjtpGJQvtZup52EZIRNZa",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "MEA ULTIMA",
+          "isrc": "DEAR42652320",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2736e835f3e432bc7e08d2d3dc3",
+          "spotify": {
+            "trackUri": "spotify:track:5dqwzLFuqimF8uCvUoNncE",
+            "trackUrl": "https://open.spotify.com/track/5dqwzLFuqimF8uCvUoNncE",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -23463,6 +23619,31 @@
           "spotify": {
             "trackUri": "spotify:track:1sW4Q4avxu8nFEDteWRoxG",
             "trackUrl": "https://open.spotify.com/track/1sW4Q4avxu8nFEDteWRoxG",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Henry Meyer",
+      "spotify": {
+        "artistId": "3ADOl2Ntu29uOehXJqW1oS",
+        "artistUri": "spotify:artist:3ADOl2Ntu29uOehXJqW1oS",
+        "artistUrl": "https://open.spotify.com/artist/3ADOl2Ntu29uOehXJqW1oS"
+      },
+      "verifiedAt": "2026-12-17T19:41:03.329Z",
+      "tracks": [
+        {
+          "title": "Awake",
+          "isrc": "QTAJG2609244",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27362b2edf3c47cbbc0974f5095",
+          "spotify": {
+            "trackUri": "spotify:track:1vJZFMqYhfQY3KRJuhKlSi",
+            "trackUrl": "https://open.spotify.com/track/1vJZFMqYhfQY3KRJuhKlSi",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -27935,6 +28116,31 @@
           "spotify": {
             "trackUri": "spotify:track:0ylMB0Ju8TkI3hDmmRrWos",
             "trackUrl": "https://open.spotify.com/track/0ylMB0Ju8TkI3hDmmRrWos",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Joynathor",
+      "spotify": {
+        "artistId": "1skX8nLuSve5GmJqb1dQI7",
+        "artistUri": "spotify:artist:1skX8nLuSve5GmJqb1dQI7",
+        "artistUrl": "https://open.spotify.com/artist/1skX8nLuSve5GmJqb1dQI7"
+      },
+      "verifiedAt": "2026-12-17T19:32:19.058Z",
+      "tracks": [
+        {
+          "title": "Purr in My Heart, Banjo",
+          "isrc": "QTAJF2676082",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2736cd7030c6fff346f77b701c9",
+          "spotify": {
+            "trackUri": "spotify:track:2r6rz7xn5GvHCwvMqhWGLL",
+            "trackUrl": "https://open.spotify.com/track/2r6rz7xn5GvHCwvMqhWGLL",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -44649,6 +44855,31 @@
       ]
     },
     {
+      "name": "Querbeetmusik",
+      "spotify": {
+        "artistId": "4kOLBru3tt0sxuWHDNpZtx",
+        "artistUri": "spotify:artist:4kOLBru3tt0sxuWHDNpZtx",
+        "artistUrl": "https://open.spotify.com/artist/4kOLBru3tt0sxuWHDNpZtx"
+      },
+      "verifiedAt": "2026-12-17T19:50:03.028Z",
+      "tracks": [
+        {
+          "title": "Bonnie and Clyde",
+          "isrc": "QTAJK2602378",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2731033e34300305df83c684f7d",
+          "spotify": {
+            "trackUri": "spotify:track:4LFeY72sH6JuDN9XmV1jKd",
+            "trackUrl": "https://open.spotify.com/track/4LFeY72sH6JuDN9XmV1jKd",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Quinta Queen",
       "spotify": {
         "artistId": "5wfV7CYXsii8v4hOd96KOG",
@@ -48547,6 +48778,31 @@
       ]
     },
     {
+      "name": "Sasha Elektroniker",
+      "spotify": {
+        "artistId": "1potfEkpwJSilfSYH2AtJ5",
+        "artistUri": "spotify:artist:1potfEkpwJSilfSYH2AtJ5",
+        "artistUrl": "https://open.spotify.com/artist/1potfEkpwJSilfSYH2AtJ5"
+      },
+      "verifiedAt": "2026-12-17T19:43:55.081Z",
+      "tracks": [
+        {
+          "title": "Skyline",
+          "isrc": "BGA472650077",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273359feacae97c9df63abbc48c",
+          "spotify": {
+            "trackUri": "spotify:track:6Dz9my7Tvi8RpT5duavnsV",
+            "trackUrl": "https://open.spotify.com/track/6Dz9my7Tvi8RpT5duavnsV",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Sau5 Bau5",
       "spotify": {
         "artistId": "1uyKuDGwX0s70tlzXqPP50",
@@ -50531,6 +50787,31 @@
           "spotify": {
             "trackUri": "spotify:track:7lEyEUdqCdN3nw674RRoKo",
             "trackUrl": "https://open.spotify.com/track/7lEyEUdqCdN3nw674RRoKo",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "SONORA RHYTHM",
+      "spotify": {
+        "artistId": "5gE8Ef9FY8YCVYrff9whEA",
+        "artistUri": "spotify:artist:5gE8Ef9FY8YCVYrff9whEA",
+        "artistUrl": "https://open.spotify.com/artist/5gE8Ef9FY8YCVYrff9whEA"
+      },
+      "verifiedAt": "2026-12-17T19:37:02.991Z",
+      "tracks": [
+        {
+          "title": "8in Sırrı",
+          "isrc": "QT3FF2644159",
+          "releaseDate": "2026-12-16",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273deef17e5e03b2e69d7808bc2",
+          "spotify": {
+            "trackUri": "spotify:track:0REbYxA34zqtsh0q8MC2Cb",
+            "trackUrl": "https://open.spotify.com/track/0REbYxA34zqtsh0q8MC2Cb",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
