@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2327,
+  "count": 2329,
   "artists": [
     {
       "name": ".aali",
@@ -4360,6 +4360,31 @@
             "albumUri": "spotify:album:3g06h4r2yaZLMLwPiiVjKC",
             "albumUrl": "https://open.spotify.com/album/3g06h4r2yaZLMLwPiiVjKC",
             "albumName": "Abyssal Ascent"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ava Fyre",
+      "spotify": {
+        "artistId": "4QnjMtqeoQ8eLDkdWDe8Ok",
+        "artistUri": "spotify:artist:4QnjMtqeoQ8eLDkdWDe8Ok",
+        "artistUrl": "https://open.spotify.com/artist/4QnjMtqeoQ8eLDkdWDe8Ok"
+      },
+      "verifiedAt": "2026-12-18T19:45:26.954Z",
+      "tracks": [
+        {
+          "title": "Last Scene",
+          "isrc": "QTAFG2614578",
+          "releaseDate": "2026-12-17",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27389f77c36f9bb76b1b78de3e5",
+          "spotify": {
+            "trackUri": "spotify:track:4FMg7Jg1NEEPCu55j4Ob8h",
+            "trackUrl": "https://open.spotify.com/track/4FMg7Jg1NEEPCu55j4Ob8h",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -49534,6 +49559,31 @@
           "spotify": {
             "trackUri": "spotify:track:4HA912EdyFtcZGgzXdl7Fq",
             "trackUrl": "https://open.spotify.com/track/4HA912EdyFtcZGgzXdl7Fq",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Showise",
+      "spotify": {
+        "artistId": "31zgOvRfCySfHMWuTS8GGl",
+        "artistUri": "spotify:artist:31zgOvRfCySfHMWuTS8GGl",
+        "artistUrl": "https://open.spotify.com/artist/31zgOvRfCySfHMWuTS8GGl"
+      },
+      "verifiedAt": "2026-12-18T19:45:09.258Z",
+      "tracks": [
+        {
+          "title": "Come closer جون لبات و می خوام",
+          "isrc": "QTAJL2668964",
+          "releaseDate": "2026-12-17",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2732672e4a1569312ac9cb92191",
+          "spotify": {
+            "trackUri": "spotify:track:3gUfLhzlvRJsO2A3Fyif0O",
+            "trackUrl": "https://open.spotify.com/track/3gUfLhzlvRJsO2A3Fyif0O",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
