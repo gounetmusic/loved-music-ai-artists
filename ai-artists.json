@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2362,
+  "count": 2364,
   "artists": [
     {
       "name": ".aali",
@@ -15814,6 +15814,31 @@
           "spotify": {
             "trackUri": "spotify:track:1uSsYgCtD1BZAEWR5dSyFp",
             "trackUrl": "https://open.spotify.com/track/1uSsYgCtD1BZAEWR5dSyFp",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "DJane drivinPenguin",
+      "spotify": {
+        "artistId": "3zwV0Gw5kjCzR8xKc5ug86",
+        "artistUri": "spotify:artist:3zwV0Gw5kjCzR8xKc5ug86",
+        "artistUrl": "https://open.spotify.com/artist/3zwV0Gw5kjCzR8xKc5ug86"
+      },
+      "verifiedAt": "2026-12-20T19:24:15.464Z",
+      "tracks": [
+        {
+          "title": "Drip Drip",
+          "isrc": "DEAR42652986",
+          "releaseDate": "2026-12-18",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2732e0f3a43534a98f4aef0a365",
+          "spotify": {
+            "trackUri": "spotify:track:7AwtFbs6QMyyXLhkCsrD7e",
+            "trackUrl": "https://open.spotify.com/track/7AwtFbs6QMyyXLhkCsrD7e",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -55518,6 +55543,45 @@
           "spotify": {
             "trackUri": "spotify:track:4WluPYxHNTpN8Z71hbwGto",
             "trackUrl": "https://open.spotify.com/track/4WluPYxHNTpN8Z71hbwGto",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Velvet Queen",
+      "spotify": {
+        "artistId": "1FwYdRZeoSNxd4yhZRxQN0",
+        "artistUri": "spotify:artist:1FwYdRZeoSNxd4yhZRxQN0",
+        "artistUrl": "https://open.spotify.com/artist/1FwYdRZeoSNxd4yhZRxQN0"
+      },
+      "verifiedAt": "2026-12-20T19:24:16.225Z",
+      "tracks": [
+        {
+          "title": "Rising Drums",
+          "isrc": "DEH742631482",
+          "releaseDate": "2026-12-18",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a64ef29c3dc950938ea725b2",
+          "spotify": {
+            "trackUri": "spotify:track:3vf8sCadLtIflOgkaFreHl",
+            "trackUrl": "https://open.spotify.com/track/3vf8sCadLtIflOgkaFreHl",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Milkway",
+          "isrc": "DEH742631480",
+          "releaseDate": "2026-12-18",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a64ef29c3dc950938ea725b2",
+          "spotify": {
+            "trackUri": "spotify:track:4zUsDc0uy6wYshoj2jv8XZ",
+            "trackUrl": "https://open.spotify.com/track/4zUsDc0uy6wYshoj2jv8XZ",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
