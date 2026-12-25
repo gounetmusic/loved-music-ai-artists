@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2512,
+  "count": 2527,
   "artists": [
     {
       "name": ".aali",
@@ -15234,6 +15234,31 @@
       ]
     },
     {
+      "name": "DJ Nineties Nostalgia",
+      "spotify": {
+        "artistId": "3URINkQqTaomlgy8vsvX7d",
+        "artistUri": "spotify:artist:3URINkQqTaomlgy8vsvX7d",
+        "artistUrl": "https://open.spotify.com/artist/3URINkQqTaomlgy8vsvX7d"
+      },
+      "verifiedAt": "2026-12-24T19:38:56.001Z",
+      "tracks": [
+        {
+          "title": "Night Becomes Forever",
+          "isrc": "QTAJQ2611293",
+          "releaseDate": "2026-12-23",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2734d423628962b9fd9994e0d78",
+          "spotify": {
+            "trackUri": "spotify:track:6H1MTae1ARcTsxxzHe8WIu",
+            "trackUrl": "https://open.spotify.com/track/6H1MTae1ARcTsxxzHe8WIu",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Dj NubY",
       "spotify": {
         "artistId": "5VA96clXSfKfGPSEiyk59k",
@@ -16445,6 +16470,31 @@
       ]
     },
     {
+      "name": "DJ TR3X",
+      "spotify": {
+        "artistId": "0LTl0MibA2Jxg7U7mfzI5H",
+        "artistUri": "spotify:artist:0LTl0MibA2Jxg7U7mfzI5H",
+        "artistUrl": "https://open.spotify.com/artist/0LTl0MibA2Jxg7U7mfzI5H"
+      },
+      "verifiedAt": "2026-12-24T19:37:59.335Z",
+      "tracks": [
+        {
+          "title": "WALLS TO JERICHO",
+          "isrc": "QTA7Z2690676",
+          "releaseDate": "2026-12-23",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736ad6216dec1c555833305bf4",
+          "spotify": {
+            "trackUri": "spotify:track:3As6ZlRbOmFgHmOk5xPkNl",
+            "trackUrl": "https://open.spotify.com/track/3As6ZlRbOmFgHmOk5xPkNl",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Dj TRIMADY",
       "spotify": {
         "artistId": "1V1Cco06e60ftRppYYnqbG",
@@ -17576,6 +17626,31 @@
       ]
     },
     {
+      "name": "DjToalmas",
+      "spotify": {
+        "artistId": "64JVZ7qPRU2gyui4J2Ufwx",
+        "artistUri": "spotify:artist:64JVZ7qPRU2gyui4J2Ufwx",
+        "artistUrl": "https://open.spotify.com/artist/64JVZ7qPRU2gyui4J2Ufwx"
+      },
+      "verifiedAt": "2026-12-25T09:34:01.689Z",
+      "tracks": [
+        {
+          "title": "Pleasantries",
+          "isrc": "QTAJQ2662130",
+          "releaseDate": "2026-12-23",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2730d9cf0e4119c0c8dfb1f00df",
+          "spotify": {
+            "trackUri": "spotify:track:3mDHWudhUuRLDkvuQ1hCYP",
+            "trackUrl": "https://open.spotify.com/track/3mDHWudhUuRLDkvuQ1hCYP",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Djunited",
       "spotify": {
         "artistId": "64dtFtWUzRwhhpefBr8we4",
@@ -18048,6 +18123,31 @@
           "spotify": {
             "trackUri": "spotify:track:06fqXLy3fWISwYq6sWqEy0",
             "trackUrl": "https://open.spotify.com/track/06fqXLy3fWISwYq6sWqEy0",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Don Vito M",
+      "spotify": {
+        "artistId": "7aoLMP6irBMZgW35xlPz5c",
+        "artistUri": "spotify:artist:7aoLMP6irBMZgW35xlPz5c",
+        "artistUrl": "https://open.spotify.com/artist/7aoLMP6irBMZgW35xlPz5c"
+      },
+      "verifiedAt": "2026-12-24T19:46:26.061Z",
+      "tracks": [
+        {
+          "title": "FaceGhost - Chanukah",
+          "isrc": "QTAJP2672157",
+          "releaseDate": "2026-12-22",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273f09630aa58f5cd2f4935f5bf",
+          "spotify": {
+            "trackUri": "spotify:track:1Y2wjR3rnVLGdSMeJz4uzX",
+            "trackUrl": "https://open.spotify.com/track/1Y2wjR3rnVLGdSMeJz4uzX",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -32486,6 +32586,31 @@
       ]
     },
     {
+      "name": "KETHKROM",
+      "spotify": {
+        "artistId": "4uqfHrNZOhMmMD4DYzqfAZ",
+        "artistUri": "spotify:artist:4uqfHrNZOhMmMD4DYzqfAZ",
+        "artistUrl": "https://open.spotify.com/artist/4uqfHrNZOhMmMD4DYzqfAZ"
+      },
+      "verifiedAt": "2026-12-24T19:38:56.843Z",
+      "tracks": [
+        {
+          "title": "One Trace",
+          "isrc": "QTAJD2651728",
+          "releaseDate": "2026-12-23",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273136510d4f32d1cdc36086394",
+          "spotify": {
+            "trackUri": "spotify:track:74gFtvW4jGw4K6TnxXEa8a",
+            "trackUrl": "https://open.spotify.com/track/74gFtvW4jGw4K6TnxXEa8a",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Kev'Laa",
       "spotify": {
         "artistId": "50nqe4OBp3ShmJicITCg5w",
@@ -34213,6 +34338,31 @@
       ]
     },
     {
+      "name": "L E Z A H",
+      "spotify": {
+        "artistId": "1LiYV5KEeIkWmEfjFXO64W",
+        "artistUri": "spotify:artist:1LiYV5KEeIkWmEfjFXO64W",
+        "artistUrl": "https://open.spotify.com/artist/1LiYV5KEeIkWmEfjFXO64W"
+      },
+      "verifiedAt": "2026-12-24T19:44:43.274Z",
+      "tracks": [
+        {
+          "title": "LUCID",
+          "isrc": "QTAJP2683407",
+          "releaseDate": "2026-12-22",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273aade17c762425a1cc0746cc9",
+          "spotify": {
+            "trackUri": "spotify:track:6IJEF6ZUyiAbrROTPS4m1y",
+            "trackUrl": "https://open.spotify.com/track/6IJEF6ZUyiAbrROTPS4m1y",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "L.porsche",
       "spotify": {
         "artistId": "5YrhURGRkitoBZ0Gnaw50n",
@@ -34461,6 +34611,31 @@
           "spotify": {
             "trackUri": "spotify:track:2SvjJRAkuHBWA3TpVFMoWz",
             "trackUrl": "https://open.spotify.com/track/2SvjJRAkuHBWA3TpVFMoWz",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Laidon Ayala",
+      "spotify": {
+        "artistId": "5o43j1whDyWYrbKWb9tjyp",
+        "artistUri": "spotify:artist:5o43j1whDyWYrbKWb9tjyp",
+        "artistUrl": "https://open.spotify.com/artist/5o43j1whDyWYrbKWb9tjyp"
+      },
+      "verifiedAt": "2026-12-24T19:41:33.698Z",
+      "tracks": [
+        {
+          "title": "Managua After Dark II: Medianoche",
+          "isrc": "QTAJP2678227",
+          "releaseDate": "2026-12-22",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273a6a54332b704fedab55b750a",
+          "spotify": {
+            "trackUri": "spotify:track:2jvuYh36K7FGqAY7wr8pXY",
+            "trackUrl": "https://open.spotify.com/track/2jvuYh36K7FGqAY7wr8pXY",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -40404,6 +40579,31 @@
       ]
     },
     {
+      "name": "MitchN",
+      "spotify": {
+        "artistId": "6xSgwYobZPE71iSDhKJB7J",
+        "artistUri": "spotify:artist:6xSgwYobZPE71iSDhKJB7J",
+        "artistUrl": "https://open.spotify.com/artist/6xSgwYobZPE71iSDhKJB7J"
+      },
+      "verifiedAt": "2026-12-24T19:53:55.683Z",
+      "tracks": [
+        {
+          "title": "Mercy In The Madness",
+          "isrc": "QTAJQ2615699",
+          "releaseDate": "2026-12-22",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b94a963643a9f7b13d22ba8b",
+          "spotify": {
+            "trackUri": "spotify:track:6VkQgopG4HkvS0luKBD5ly",
+            "trackUrl": "https://open.spotify.com/track/6VkQgopG4HkvS0luKBD5ly",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "MITUB3R",
       "spotify": {
         "artistId": "0KEJL9QQwCgtl2D2UfYtZg",
@@ -43804,6 +44004,31 @@
           "spotify": {
             "trackUri": "spotify:track:4bLU2qXVh97ULJqFsOz6pX",
             "trackUrl": "https://open.spotify.com/track/4bLU2qXVh97ULJqFsOz6pX",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "NOC ZERO",
+      "spotify": {
+        "artistId": "019VZmSJ2nvo2i6x7Reve6",
+        "artistUri": "spotify:artist:019VZmSJ2nvo2i6x7Reve6",
+        "artistUrl": "https://open.spotify.com/artist/019VZmSJ2nvo2i6x7Reve6"
+      },
+      "verifiedAt": "2026-12-25T09:34:14.277Z",
+      "tracks": [
+        {
+          "title": "The Void",
+          "isrc": "QTAJJ2676485",
+          "releaseDate": "2026-12-23",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273c741a0a9d1278b89bb0fe830",
+          "spotify": {
+            "trackUri": "spotify:track:2UeoeUxyAAjqdm9PYp3JkD",
+            "trackUrl": "https://open.spotify.com/track/2UeoeUxyAAjqdm9PYp3JkD",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -49547,6 +49772,31 @@
           "spotify": {
             "trackUri": "spotify:track:48y4m8z0smwGXj5DuZ7dFO",
             "trackUrl": "https://open.spotify.com/track/48y4m8z0smwGXj5DuZ7dFO",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "RAYDON JULUMA.",
+      "spotify": {
+        "artistId": "7tDyZSK0g0myVhqBBIQ4bB",
+        "artistUri": "spotify:artist:7tDyZSK0g0myVhqBBIQ4bB",
+        "artistUrl": "https://open.spotify.com/artist/7tDyZSK0g0myVhqBBIQ4bB"
+      },
+      "verifiedAt": "2026-12-25T09:36:14.601Z",
+      "tracks": [
+        {
+          "title": "SÓLO, UN SUEÑO. - Spanglish Version",
+          "isrc": "QTAJN2680515",
+          "releaseDate": "2026-12-22",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27399405d3f30bd0525f629f915",
+          "spotify": {
+            "trackUri": "spotify:track:3HPuUDuffjZq4CqAJ0IFHJ",
+            "trackUrl": "https://open.spotify.com/track/3HPuUDuffjZq4CqAJ0IFHJ",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -58548,6 +58798,31 @@
       ]
     },
     {
+      "name": "TEKHNOLOZHKA",
+      "spotify": {
+        "artistId": "4TOsKEZzlVAqRyug2rvV8C",
+        "artistUri": "spotify:artist:4TOsKEZzlVAqRyug2rvV8C",
+        "artistUrl": "https://open.spotify.com/artist/4TOsKEZzlVAqRyug2rvV8C"
+      },
+      "verifiedAt": "2026-12-24T19:50:17.702Z",
+      "tracks": [
+        {
+          "title": "Mitternacht.",
+          "isrc": "QTAJN2648730",
+          "releaseDate": "2026-12-22",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27315afaff2af5c6ff413d452d4",
+          "spotify": {
+            "trackUri": "spotify:track:4t6Vag84C0lAbBt5TvG3ed",
+            "trackUrl": "https://open.spotify.com/track/4t6Vag84C0lAbBt5TvG3ed",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "TekTitan",
       "spotify": {
         "artistId": "4Ikn4C7x8JtATHXRpudhEc",
@@ -59424,6 +59699,31 @@
           "spotify": {
             "trackUri": "spotify:track:7bxbTt0Be8AORWHIW1DGNT",
             "trackUrl": "https://open.spotify.com/track/7bxbTt0Be8AORWHIW1DGNT",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Naked Truth",
+      "spotify": {
+        "artistId": "2xCnmqC1ScSdPO0dJmOlBa",
+        "artistUri": "spotify:artist:2xCnmqC1ScSdPO0dJmOlBa",
+        "artistUrl": "https://open.spotify.com/artist/2xCnmqC1ScSdPO0dJmOlBa"
+      },
+      "verifiedAt": "2026-12-25T09:34:30.251Z",
+      "tracks": [
+        {
+          "title": "Before We Were Stars",
+          "isrc": "QTAJQ2644272",
+          "releaseDate": "2026-12-23",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2738b37293e56e82535430f6ea3",
+          "spotify": {
+            "trackUri": "spotify:track:1NfmY1gCaoxqLq7aiP4NVK",
+            "trackUrl": "https://open.spotify.com/track/1NfmY1gCaoxqLq7aiP4NVK",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -64491,6 +64791,31 @@
       ]
     },
     {
+      "name": "Waxolator",
+      "spotify": {
+        "artistId": "5vzfMDC0uY2LdpRjFfDkZm",
+        "artistUri": "spotify:artist:5vzfMDC0uY2LdpRjFfDkZm",
+        "artistUrl": "https://open.spotify.com/artist/5vzfMDC0uY2LdpRjFfDkZm"
+      },
+      "verifiedAt": "2026-12-24T19:45:42.083Z",
+      "tracks": [
+        {
+          "title": "Somewhere Beyond the Blue",
+          "isrc": "QTAJQ2609648",
+          "releaseDate": "2026-12-22",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273b68c5c07bce4b26a7a29fdb9",
+          "spotify": {
+            "trackUri": "spotify:track:7gPMeFhe0VzIfPjFMgELkj",
+            "trackUrl": "https://open.spotify.com/track/7gPMeFhe0VzIfPjFMgELkj",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Webbbrand Beatsmith",
       "spotify": {
         "artistId": "61iQuCBn4QWdlUixiztaQo",
@@ -64611,6 +64936,31 @@
             "albumUri": "spotify:album:7HHaYPbbt5uwbGSARg7zHj",
             "albumUrl": "https://open.spotify.com/album/7HHaYPbbt5uwbGSARg7zHj",
             "albumName": "In The House of Quiet Things"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wemmswerken",
+      "spotify": {
+        "artistId": "7kh49lKusJRJXN2orzP9cd",
+        "artistUri": "spotify:artist:7kh49lKusJRJXN2orzP9cd",
+        "artistUrl": "https://open.spotify.com/artist/7kh49lKusJRJXN2orzP9cd"
+      },
+      "verifiedAt": "2026-12-24T19:46:52.927Z",
+      "tracks": [
+        {
+          "title": "Gearshroud",
+          "isrc": "QTAJF2647039",
+          "releaseDate": "2026-12-22",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2735bddaaa71ad8849cb2ffe9e8",
+          "spotify": {
+            "trackUri": "spotify:track:3f0BkKTXgez8KnmlaMhVUY",
+            "trackUrl": "https://open.spotify.com/track/3f0BkKTXgez8KnmlaMhVUY",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -65296,6 +65646,31 @@
           "spotify": {
             "trackUri": "spotify:track:5e1eyRgpJGZXRaBJcUGEyN",
             "trackUrl": "https://open.spotify.com/track/5e1eyRgpJGZXRaBJcUGEyN",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Y-STN",
+      "spotify": {
+        "artistId": "0d3x6l4tDn74uTkTjacZwt",
+        "artistUri": "spotify:artist:0d3x6l4tDn74uTkTjacZwt",
+        "artistUrl": "https://open.spotify.com/artist/0d3x6l4tDn74uTkTjacZwt"
+      },
+      "verifiedAt": "2026-12-24T15:58:39.158Z",
+      "tracks": [
+        {
+          "title": "ACID LOAD ME - IANN&K-PI EDIT",
+          "isrc": "QTAJH2658810",
+          "releaseDate": "2026-12-21",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273ab9e1001ea204ba9b1e3dfd8",
+          "spotify": {
+            "trackUri": "spotify:track:2FLeg6wOOevep4mq8BauV9",
+            "trackUrl": "https://open.spotify.com/track/2FLeg6wOOevep4mq8BauV9",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
