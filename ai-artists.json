@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2555,
+  "count": 2562,
   "artists": [
     {
       "name": ".aali",
@@ -4133,6 +4133,31 @@
           "spotify": {
             "trackUri": "spotify:track:7mfXb5f4ie7voEhvbACio1",
             "trackUrl": "https://open.spotify.com/track/7mfXb5f4ie7voEhvbACio1",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Astro Pulse",
+      "spotify": {
+        "artistId": "5ry3e5Eeoyma8ZnSBjYDTQ",
+        "artistUri": "spotify:artist:5ry3e5Eeoyma8ZnSBjYDTQ",
+        "artistUrl": "https://open.spotify.com/artist/5ry3e5Eeoyma8ZnSBjYDTQ"
+      },
+      "verifiedAt": "2026-12-26T20:08:04.744Z",
+      "tracks": [
+        {
+          "title": "Pressure Control",
+          "isrc": "QZWDD2696672",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e155bbb8b08475d6b15ec7fe",
+          "spotify": {
+            "trackUri": "spotify:track:2HPYi3wAruxjrsslkqq1SH",
+            "trackUrl": "https://open.spotify.com/track/2HPYi3wAruxjrsslkqq1SH",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -12018,6 +12043,31 @@
       ]
     },
     {
+      "name": "Def Ferrer",
+      "spotify": {
+        "artistId": "7Al0jbNH4w5ydUoTODKfyC",
+        "artistUri": "spotify:artist:7Al0jbNH4w5ydUoTODKfyC",
+        "artistUrl": "https://open.spotify.com/artist/7Al0jbNH4w5ydUoTODKfyC"
+      },
+      "verifiedAt": "2026-12-26T20:10:39.266Z",
+      "tracks": [
+        {
+          "title": "Black Melody",
+          "isrc": "QZWDE2684210",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27352b7bc29ed63cb55fb117f10",
+          "spotify": {
+            "trackUri": "spotify:track:42b135yYJfR41HKa2C0FqI",
+            "trackUrl": "https://open.spotify.com/track/42b135yYJfR41HKa2C0FqI",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Def Hard",
       "spotify": {
         "artistId": "34KFlz3wX7tXoAQVI0zsgu",
@@ -13479,6 +13529,31 @@
           "spotify": {
             "trackUri": "spotify:track:4456yAXjw9TAZg58aOAlkr",
             "trackUrl": "https://open.spotify.com/track/4456yAXjw9TAZg58aOAlkr",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "DJ BAARRI",
+      "spotify": {
+        "artistId": "0lYgTbv35K3v5QtkL3k4ds",
+        "artistUri": "spotify:artist:0lYgTbv35K3v5QtkL3k4ds",
+        "artistUrl": "https://open.spotify.com/artist/0lYgTbv35K3v5QtkL3k4ds"
+      },
+      "verifiedAt": "2026-12-26T20:00:45.686Z",
+      "tracks": [
+        {
+          "title": "Sexy Dance",
+          "isrc": "QTAJQ2676999",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273ec247899f1ad97c848ad662b",
+          "spotify": {
+            "trackUri": "spotify:track:5zcHDYOHDl5lpwCqmW8Py5",
+            "trackUrl": "https://open.spotify.com/track/5zcHDYOHDl5lpwCqmW8Py5",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -24711,6 +24786,45 @@
       ]
     },
     {
+      "name": "GRAJO",
+      "spotify": {
+        "artistId": "0Cu6rQNU0bpe0hmRlh1xuY",
+        "artistUri": "spotify:artist:0Cu6rQNU0bpe0hmRlh1xuY",
+        "artistUrl": "https://open.spotify.com/artist/0Cu6rQNU0bpe0hmRlh1xuY"
+      },
+      "verifiedAt": "2026-12-26T19:47:06.898Z",
+      "tracks": [
+        {
+          "title": "Kinetic (Live TR8S)",
+          "isrc": "QTAJQ2649617",
+          "releaseDate": "2026-12-24",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e5a6560d9cc2a36e0fc74ec8",
+          "spotify": {
+            "trackUri": "spotify:track:1tNcIMrLSZ5p6W5JihEs22",
+            "trackUrl": "https://open.spotify.com/track/1tNcIMrLSZ5p6W5JihEs22",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Synapse",
+          "isrc": "QTAF72612625",
+          "releaseDate": "2026-11-26",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273d7ce6c78e65d9298593f7862",
+          "spotify": {
+            "trackUri": "spotify:track:1C9LrSXlUHAbNzgPdi8gpz",
+            "trackUrl": "https://open.spotify.com/track/1C9LrSXlUHAbNzgPdi8gpz",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "GRAND MANITOU",
       "spotify": {
         "artistId": "2bquevuMEG6O6uO4pYjZNA",
@@ -26568,6 +26682,31 @@
           "spotify": {
             "trackUri": "spotify:track:3b1aJZcpKoA7yCV72At4xD",
             "trackUrl": "https://open.spotify.com/track/3b1aJZcpKoA7yCV72At4xD",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "House of Pyramids",
+      "spotify": {
+        "artistId": "0A1PhWjfQyLXaqjtJbGJmm",
+        "artistUri": "spotify:artist:0A1PhWjfQyLXaqjtJbGJmm",
+        "artistUrl": "https://open.spotify.com/artist/0A1PhWjfQyLXaqjtJbGJmm"
+      },
+      "verifiedAt": "2026-12-26T19:43:08.847Z",
+      "tracks": [
+        {
+          "title": "Glock & Spiel",
+          "isrc": "QTAJD2670649",
+          "releaseDate": "2026-12-06",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273248aa4957bf6f66762dd6db6",
+          "spotify": {
+            "trackUri": "spotify:track:2dMhrRHADVrmnzzPVuEEL6",
+            "trackUrl": "https://open.spotify.com/track/2dMhrRHADVrmnzzPVuEEL6",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -45870,6 +46009,31 @@
       ]
     },
     {
+      "name": "Official DJ LG",
+      "spotify": {
+        "artistId": "5v824lVpfv4KH5viaAGPUQ",
+        "artistUri": "spotify:artist:5v824lVpfv4KH5viaAGPUQ",
+        "artistUrl": "https://open.spotify.com/artist/5v824lVpfv4KH5viaAGPUQ"
+      },
+      "verifiedAt": "2026-12-26T19:55:34.440Z",
+      "tracks": [
+        {
+          "title": "Where The Light Goes",
+          "isrc": "QTAJJ2675871",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273bdcba85e8e5b290a79e7787b",
+          "spotify": {
+            "trackUri": "spotify:track:13tl7DXSGVCBFJECwGGYkM",
+            "trackUrl": "https://open.spotify.com/track/13tl7DXSGVCBFJECwGGYkM",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "OHTUNE MUSIC GENERATION",
       "spotify": {
         "artistId": "0qNgWb8Cv06t2rHAOhDYaD",
@@ -54719,6 +54883,31 @@
           "spotify": {
             "trackUri": "spotify:track:6j5tt71VFRG5q4Ke1kqYED",
             "trackUrl": "https://open.spotify.com/track/6j5tt71VFRG5q4Ke1kqYED",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "SharPBell",
+      "spotify": {
+        "artistId": "21ngpdC9nwuCbLthzEKrmD",
+        "artistUri": "spotify:artist:21ngpdC9nwuCbLthzEKrmD",
+        "artistUrl": "https://open.spotify.com/artist/21ngpdC9nwuCbLthzEKrmD"
+      },
+      "verifiedAt": "2026-12-26T19:42:51.401Z",
+      "tracks": [
+        {
+          "title": "MOMENT",
+          "isrc": "QTAFF2612142",
+          "releaseDate": "2026-12-06",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273ded8333fef35a3448a667c11",
+          "spotify": {
+            "trackUri": "spotify:track:656mrpfBD4z6hH9NKksCoy",
+            "trackUrl": "https://open.spotify.com/track/656mrpfBD4z6hH9NKksCoy",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
