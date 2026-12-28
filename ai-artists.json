@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2562,
+  "count": 2565,
   "artists": [
     {
       "name": ".aali",
@@ -8710,6 +8710,31 @@
       ]
     },
     {
+      "name": "Chicagoboy",
+      "spotify": {
+        "artistId": "51JiR75WmELbwtyZfbQ4iJ",
+        "artistUri": "spotify:artist:51JiR75WmELbwtyZfbQ4iJ",
+        "artistUrl": "https://open.spotify.com/artist/51JiR75WmELbwtyZfbQ4iJ"
+      },
+      "verifiedAt": "2026-12-27T19:29:06.632Z",
+      "tracks": [
+        {
+          "title": "At First Light - Ambient Version",
+          "isrc": "QZWV32696635",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a62e1f9c0caf06a472706281",
+          "spotify": {
+            "trackUri": "spotify:track:2SCkuXDJVkt2cv9NVCmemj",
+            "trackUrl": "https://open.spotify.com/track/2SCkuXDJVkt2cv9NVCmemj",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Chill Music Motif",
       "spotify": {
         "artistId": "0N0TGSkeeLoh5G7QTJ226Q",
@@ -9052,6 +9077,31 @@
           "spotify": {
             "trackUri": "spotify:track:52OAC2KNeGdOLlXeDZHKCe",
             "trackUrl": "https://open.spotify.com/track/52OAC2KNeGdOLlXeDZHKCe",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "CHUUR",
+      "spotify": {
+        "artistId": "3zdsW5NrXCRcNFMbdLVkQV",
+        "artistUri": "spotify:artist:3zdsW5NrXCRcNFMbdLVkQV",
+        "artistUrl": "https://open.spotify.com/artist/3zdsW5NrXCRcNFMbdLVkQV"
+      },
+      "verifiedAt": "2026-12-27T19:30:35.867Z",
+      "tracks": [
+        {
+          "title": "Relax!",
+          "isrc": "CHH212642622",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27328cfe1ea0bee4b3f5f8e2d3e",
+          "spotify": {
+            "trackUri": "spotify:track:7gtY5dk8Qn7S5i5fV6iTIK",
+            "trackUrl": "https://open.spotify.com/track/7gtY5dk8Qn7S5i5fV6iTIK",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -27488,6 +27538,31 @@
           "spotify": {
             "trackUri": "spotify:track:6UTMRjpwO7w7DPTMwOMVJu",
             "trackUrl": "https://open.spotify.com/track/6UTMRjpwO7w7DPTMwOMVJu",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "im.p.act",
+      "spotify": {
+        "artistId": "7s4gwEgLa6okuQnbDJyZLS",
+        "artistUri": "spotify:artist:7s4gwEgLa6okuQnbDJyZLS",
+        "artistUrl": "https://open.spotify.com/artist/7s4gwEgLa6okuQnbDJyZLS"
+      },
+      "verifiedAt": "2026-12-27T19:30:35.867Z",
+      "tracks": [
+        {
+          "title": "Relax!",
+          "isrc": "CHH212642622",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27328cfe1ea0bee4b3f5f8e2d3e",
+          "spotify": {
+            "trackUri": "spotify:track:7gtY5dk8Qn7S5i5fV6iTIK",
+            "trackUrl": "https://open.spotify.com/track/7gtY5dk8Qn7S5i5fV6iTIK",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
