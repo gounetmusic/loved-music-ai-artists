@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2565,
+  "count": 2573,
   "artists": [
     {
       "name": ".aali",
@@ -5665,6 +5665,31 @@
           "spotify": {
             "trackUri": "spotify:track:6g7raMlhTkqScoKo7lAZtX",
             "trackUrl": "https://open.spotify.com/track/6g7raMlhTkqScoKo7lAZtX",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bay Sinyal",
+      "spotify": {
+        "artistId": "3EDfmkPMaURpYW6aZqkxXZ",
+        "artistUri": "spotify:artist:3EDfmkPMaURpYW6aZqkxXZ",
+        "artistUrl": "https://open.spotify.com/artist/3EDfmkPMaURpYW6aZqkxXZ"
+      },
+      "verifiedAt": "2026-12-28T19:57:27.067Z",
+      "tracks": [
+        {
+          "title": "Reste",
+          "isrc": "QTAJR2690520",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273368e603e10dbba0cc99b40b9",
+          "spotify": {
+            "trackUri": "spotify:track:45TfzoYaxCcFNtKwTxVEKQ",
+            "trackUrl": "https://open.spotify.com/track/45TfzoYaxCcFNtKwTxVEKQ",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -11843,6 +11868,31 @@
       ]
     },
     {
+      "name": "DDL Radio",
+      "spotify": {
+        "artistId": "3fAUa05aBjdWvKuvlkh6fV",
+        "artistUri": "spotify:artist:3fAUa05aBjdWvKuvlkh6fV",
+        "artistUrl": "https://open.spotify.com/artist/3fAUa05aBjdWvKuvlkh6fV"
+      },
+      "verifiedAt": "2026-12-28T19:46:30.363Z",
+      "tracks": [
+        {
+          "title": "Beach Rout",
+          "isrc": "QTAJR2620888",
+          "releaseDate": "2026-12-26",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273bb831c0905754d67da233411",
+          "spotify": {
+            "trackUri": "spotify:track:4H4v0N7nPIfiC3aN7yRiQ5",
+            "trackUrl": "https://open.spotify.com/track/4H4v0N7nPIfiC3aN7yRiQ5",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "DE/KO",
       "spotify": {
         "artistId": "3Ny7otYZE8ivEs5jsPRRoZ",
@@ -13882,6 +13932,45 @@
             "albumUri": "spotify:album:2NtVWd6wI7IdOMNQ8YcrJL",
             "albumUrl": "https://open.spotify.com/album/2NtVWd6wI7IdOMNQ8YcrJL",
             "albumName": "el pelao"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DJ chookylightningfrog",
+      "spotify": {
+        "artistId": "1l7UUA4UfgmJ1IAlTusDSE",
+        "artistUri": "spotify:artist:1l7UUA4UfgmJ1IAlTusDSE",
+        "artistUrl": "https://open.spotify.com/artist/1l7UUA4UfgmJ1IAlTusDSE"
+      },
+      "verifiedAt": "2026-12-28T19:50:41.646Z",
+      "tracks": [
+        {
+          "title": "Green Hat",
+          "isrc": "DEH742632675",
+          "releaseDate": "2026-12-26",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a15a259526ba0591ff3cc94e",
+          "spotify": {
+            "trackUri": "spotify:track:1qLNCw2kEHm3mCAmstaQ9k",
+            "trackUrl": "https://open.spotify.com/track/1qLNCw2kEHm3mCAmstaQ9k",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        },
+        {
+          "title": "Happy Hour",
+          "isrc": "DEH742632676",
+          "releaseDate": "2026-12-26",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a15a259526ba0591ff3cc94e",
+          "spotify": {
+            "trackUri": "spotify:track:6LNqZhIVSbehxmf1kpNqJe",
+            "trackUrl": "https://open.spotify.com/track/6LNqZhIVSbehxmf1kpNqJe",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -23422,6 +23511,31 @@
       ]
     },
     {
+      "name": "Free Man J's",
+      "spotify": {
+        "artistId": "0licP9Xbx6Ytea1iowIyXG",
+        "artistUri": "spotify:artist:0licP9Xbx6Ytea1iowIyXG",
+        "artistUrl": "https://open.spotify.com/artist/0licP9Xbx6Ytea1iowIyXG"
+      },
+      "verifiedAt": "2026-12-28T19:57:10.956Z",
+      "tracks": [
+        {
+          "title": "Don't Panic, Take Two Breaths",
+          "isrc": "QTAJR2654458",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2731b5a4f0178e41ceb4754a531",
+          "spotify": {
+            "trackUri": "spotify:track:3sCv91dq5Ror5i0JsaYuYw",
+            "trackUrl": "https://open.spotify.com/track/3sCv91dq5Ror5i0JsaYuYw",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Free Tecno",
       "spotify": {
         "artistId": "4TOfQIc6VbkTnm1V0QRrzW",
@@ -23880,6 +23994,31 @@
           "spotify": {
             "trackUri": "spotify:track:5XyfkS8tIsoDiLXRO9KLsS",
             "trackUrl": "https://open.spotify.com/track/5XyfkS8tIsoDiLXRO9KLsS",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "GALIDOLL",
+      "spotify": {
+        "artistId": "3WU8a4QryOPPXB1eBJ24zu",
+        "artistUri": "spotify:artist:3WU8a4QryOPPXB1eBJ24zu",
+        "artistUrl": "https://open.spotify.com/artist/3WU8a4QryOPPXB1eBJ24zu"
+      },
+      "verifiedAt": "2026-12-28T19:44:27.544Z",
+      "tracks": [
+        {
+          "title": "Freedom Is My Luxury",
+          "isrc": "QTAJK2686045",
+          "releaseDate": "2026-12-26",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27327e934d4c76c3bd9ac09d666",
+          "spotify": {
+            "trackUri": "spotify:track:0VqGeexfJvPuCFpxadwGyK",
+            "trackUrl": "https://open.spotify.com/track/0VqGeexfJvPuCFpxadwGyK",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -24703,6 +24842,31 @@
           "spotify": {
             "trackUri": "spotify:track:1FPGkX2xLCXoeQhzgzVQ3o",
             "trackUrl": "https://open.spotify.com/track/1FPGkX2xLCXoeQhzgzVQ3o",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Goab",
+      "spotify": {
+        "artistId": "1j4sQRCnjIAuspJ9An06Kp",
+        "artistUri": "spotify:artist:1j4sQRCnjIAuspJ9An06Kp",
+        "artistUrl": "https://open.spotify.com/artist/1j4sQRCnjIAuspJ9An06Kp"
+      },
+      "verifiedAt": "2026-12-28T19:46:29.628Z",
+      "tracks": [
+        {
+          "title": "Unutmadım",
+          "isrc": "QT66G2636641",
+          "releaseDate": "2026-12-26",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273b20963d6650097e0ea5444e6",
+          "spotify": {
+            "trackUri": "spotify:track:4BfyXrkgJ0ym8hgCXUXraM",
+            "trackUrl": "https://open.spotify.com/track/4BfyXrkgJ0ym8hgCXUXraM",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -34989,6 +35153,31 @@
       ]
     },
     {
+      "name": "Kyra G",
+      "spotify": {
+        "artistId": "1ysXvc4bXw6jnH1OFFXsd8",
+        "artistUri": "spotify:artist:1ysXvc4bXw6jnH1OFFXsd8",
+        "artistUrl": "https://open.spotify.com/artist/1ysXvc4bXw6jnH1OFFXsd8"
+      },
+      "verifiedAt": "2026-12-28T19:58:49.772Z",
+      "tracks": [
+        {
+          "title": "dont worry yours inside",
+          "isrc": "QTAJR2678249",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273e5d5b5f4610c219bdbe4e27f",
+          "spotify": {
+            "trackUri": "spotify:track:1Nr12Ji2GEz4BMb75iNIPB",
+            "trackUrl": "https://open.spotify.com/track/1Nr12Ji2GEz4BMb75iNIPB",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Kyto",
       "spotify": {
         "artistId": "1shHLRM69G8KydUMzQwkZM",
@@ -39430,6 +39619,31 @@
             "albumUri": "spotify:album:4Hd0KDJDYDPmKNE7KNzhe7",
             "albumUrl": "https://open.spotify.com/album/4Hd0KDJDYDPmKNE7KNzhe7",
             "albumName": "He Loves He's A Dancer"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mattropolis",
+      "spotify": {
+        "artistId": "7IwErXj2XMq4DMnK34YtAD",
+        "artistUri": "spotify:artist:7IwErXj2XMq4DMnK34YtAD",
+        "artistUrl": "https://open.spotify.com/artist/7IwErXj2XMq4DMnK34YtAD"
+      },
+      "verifiedAt": "2026-12-28T20:02:39.328Z",
+      "tracks": [
+        {
+          "title": "Sleep, Little Toys",
+          "isrc": "QTAJR2657703",
+          "releaseDate": "2026-12-25",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27336e968243efd7d8e00d1e621",
+          "spotify": {
+            "trackUri": "spotify:track:5v41NDuivrYHMVK7zhrPwC",
+            "trackUrl": "https://open.spotify.com/track/5v41NDuivrYHMVK7zhrPwC",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
