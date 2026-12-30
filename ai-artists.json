@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2573,
+  "count": 2585,
   "artists": [
     {
       "name": ".aali",
@@ -944,6 +944,31 @@
           "spotify": {
             "trackUri": "spotify:track:4gWSYlMC2Epr9Emm6VROJ2",
             "trackUrl": "https://open.spotify.com/track/4gWSYlMC2Epr9Emm6VROJ2",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Aerakii",
+      "spotify": {
+        "artistId": "1OeS0oqDBI42OTLcdSGYfg",
+        "artistUri": "spotify:artist:1OeS0oqDBI42OTLcdSGYfg",
+        "artistUrl": "https://open.spotify.com/artist/1OeS0oqDBI42OTLcdSGYfg"
+      },
+      "verifiedAt": "2026-12-29T19:41:00.982Z",
+      "tracks": [
+        {
+          "title": "My Voice Came Back - Club Edit",
+          "isrc": "QTAJN2698696",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2735b8ba5452cdf617cbc74725c",
+          "spotify": {
+            "trackUri": "spotify:track:68VicpnbASLPJVFJSIK4dp",
+            "trackUrl": "https://open.spotify.com/track/68VicpnbASLPJVFJSIK4dp",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -5501,6 +5526,31 @@
           "spotify": {
             "trackUri": "spotify:track:2y51LGIzVdOmXdz85dz4TS",
             "trackUrl": "https://open.spotify.com/track/2y51LGIzVdOmXdz85dz4TS",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "BANGIN HAMMERS",
+      "spotify": {
+        "artistId": "7Ln0ybUUGkz1guuP5fHZOh",
+        "artistUri": "spotify:artist:7Ln0ybUUGkz1guuP5fHZOh",
+        "artistUrl": "https://open.spotify.com/artist/7Ln0ybUUGkz1guuP5fHZOh"
+      },
+      "verifiedAt": "2026-12-29T19:38:16.186Z",
+      "tracks": [
+        {
+          "title": "31 FUN SECS",
+          "isrc": "QTAJH2652522",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27361f4bd5a3dd47c34918570dc",
+          "spotify": {
+            "trackUri": "spotify:track:3QQmN67omMoIB5UGjKDLHB",
+            "trackUrl": "https://open.spotify.com/track/3QQmN67omMoIB5UGjKDLHB",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -12837,6 +12887,31 @@
             "albumUri": "spotify:album:6gpxSH33PSRSEDHntCBvpD",
             "albumUrl": "https://open.spotify.com/album/6gpxSH33PSRSEDHntCBvpD",
             "albumName": "TuTu uu"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DG Pra Cima do Funk",
+      "spotify": {
+        "artistId": "5AeL9HXlldc8FSZtNK4E6s",
+        "artistUri": "spotify:artist:5AeL9HXlldc8FSZtNK4E6s",
+        "artistUrl": "https://open.spotify.com/artist/5AeL9HXlldc8FSZtNK4E6s"
+      },
+      "verifiedAt": "2026-12-29T19:39:38.451Z",
+      "tracks": [
+        {
+          "title": "OUTRO SOL",
+          "isrc": "BCE7P2608712",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273384e5c4060222cf92d1d3f40",
+          "spotify": {
+            "trackUri": "spotify:track:4lqem5IEIVgrpGb0tS0Q0B",
+            "trackUrl": "https://open.spotify.com/track/4lqem5IEIVgrpGb0tS0Q0B",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -24622,6 +24697,31 @@
       ]
     },
     {
+      "name": "Gina the Tonic",
+      "spotify": {
+        "artistId": "4kRPVMKLFVAsGSa596HUvi",
+        "artistUri": "spotify:artist:4kRPVMKLFVAsGSa596HUvi",
+        "artistUrl": "https://open.spotify.com/artist/4kRPVMKLFVAsGSa596HUvi"
+      },
+      "verifiedAt": "2026-12-29T19:29:23.300Z",
+      "tracks": [
+        {
+          "title": "Capture The Moment",
+          "isrc": "QTAJK2686988",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27309f909ff53d0da9e38fa81f7",
+          "spotify": {
+            "trackUri": "spotify:track:0EHQpjqZrXFS77rlYYpYhC",
+            "trackUrl": "https://open.spotify.com/track/0EHQpjqZrXFS77rlYYpYhC",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Giovanni Pasquariello",
       "spotify": {
         "artistId": "6oSjReMCCzYHZTnpGY7FRp",
@@ -26663,6 +26763,31 @@
             "albumUri": "spotify:album:4oRx4YbVVZpuvuAM3yjRPr",
             "albumUrl": "https://open.spotify.com/album/4oRx4YbVVZpuvuAM3yjRPr",
             "albumName": "HINCHALA BIT"
+          }
+        }
+      ]
+    },
+    {
+      "name": "HIND",
+      "spotify": {
+        "artistId": "0kMhUXU7rAjseq2hJKH6Ou",
+        "artistUri": "spotify:artist:0kMhUXU7rAjseq2hJKH6Ou",
+        "artistUrl": "https://open.spotify.com/artist/0kMhUXU7rAjseq2hJKH6Ou"
+      },
+      "verifiedAt": "2026-12-29T19:35:58.899Z",
+      "tracks": [
+        {
+          "title": "We Are Alive",
+          "isrc": "QTAJP2666554",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b27334db70230a0cf6b556f1ad3b",
+          "spotify": {
+            "trackUri": "spotify:track:0f3wasP1mRxVjC2n45IaGC",
+            "trackUrl": "https://open.spotify.com/track/0f3wasP1mRxVjC2n45IaGC",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -40452,6 +40577,31 @@
       ]
     },
     {
+      "name": "Melvig",
+      "spotify": {
+        "artistId": "740SqwN7eLDENNcICZXIkK",
+        "artistUri": "spotify:artist:740SqwN7eLDENNcICZXIkK",
+        "artistUrl": "https://open.spotify.com/artist/740SqwN7eLDENNcICZXIkK"
+      },
+      "verifiedAt": "2026-12-29T19:44:07.196Z",
+      "tracks": [
+        {
+          "title": "Beacon Code",
+          "isrc": "QTAJE2657225",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2734e43b5df049c7035058bd221",
+          "spotify": {
+            "trackUri": "spotify:track:0O21oE58K5nk1I35KpfE9O",
+            "trackUrl": "https://open.spotify.com/track/0O21oE58K5nk1I35KpfE9O",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Memra Void",
       "spotify": {
         "artistId": "2fSsaJhnjFIoBgktzZbArJ",
@@ -40719,6 +40869,31 @@
           "spotify": {
             "trackUri": "spotify:track:6JTAe9TJDdY0xTKGPPOeZ5",
             "trackUrl": "https://open.spotify.com/track/6JTAe9TJDdY0xTKGPPOeZ5",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Michele Di Paola",
+      "spotify": {
+        "artistId": "71O0URvov9ap9c1t2lYgHe",
+        "artistUri": "spotify:artist:71O0URvov9ap9c1t2lYgHe",
+        "artistUrl": "https://open.spotify.com/artist/71O0URvov9ap9c1t2lYgHe"
+      },
+      "verifiedAt": "2026-12-29T19:35:44.791Z",
+      "tracks": [
+        {
+          "title": "Bora Bora (Tanta Roba Roba) [EDM Version]",
+          "isrc": "QT66E2614605",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273138ebd297986bc9bcd4c9fed",
+          "spotify": {
+            "trackUri": "spotify:track:08gjZYgRwJgCL1J2DPA3C7",
+            "trackUrl": "https://open.spotify.com/track/08gjZYgRwJgCL1J2DPA3C7",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -49511,6 +49686,31 @@
       ]
     },
     {
+      "name": "Prod.JotaL",
+      "spotify": {
+        "artistId": "2OBNx4B0hJXFFpAd6eBty8",
+        "artistUri": "spotify:artist:2OBNx4B0hJXFFpAd6eBty8",
+        "artistUrl": "https://open.spotify.com/artist/2OBNx4B0hJXFFpAd6eBty8"
+      },
+      "verifiedAt": "2026-12-29T19:39:38.451Z",
+      "tracks": [
+        {
+          "title": "OUTRO SOL",
+          "isrc": "BCE7P2608712",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273384e5c4060222cf92d1d3f40",
+          "spotify": {
+            "trackUri": "spotify:track:4lqem5IEIVgrpGb0tS0Q0B",
+            "trackUrl": "https://open.spotify.com/track/4lqem5IEIVgrpGb0tS0Q0B",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Producer Koash",
       "spotify": {
         "artistId": "75qe2Yu6xiEMA4hRIWTJp1",
@@ -50965,6 +51165,31 @@
           "spotify": {
             "trackUri": "spotify:track:3HPuUDuffjZq4CqAJ0IFHJ",
             "trackUrl": "https://open.spotify.com/track/3HPuUDuffjZq4CqAJ0IFHJ",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Razil",
+      "spotify": {
+        "artistId": "46vpOceLH5Z1UIotWxY8kl",
+        "artistUri": "spotify:artist:46vpOceLH5Z1UIotWxY8kl",
+        "artistUrl": "https://open.spotify.com/artist/46vpOceLH5Z1UIotWxY8kl"
+      },
+      "verifiedAt": "2026-12-29T19:41:00.982Z",
+      "tracks": [
+        {
+          "title": "My Voice Came Back - Club Edit",
+          "isrc": "QTAJN2698696",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2735b8ba5452cdf617cbc74725c",
+          "spotify": {
+            "trackUri": "spotify:track:68VicpnbASLPJVFJSIK4dp",
+            "trackUrl": "https://open.spotify.com/track/68VicpnbASLPJVFJSIK4dp",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -54972,6 +55197,31 @@
           "spotify": {
             "trackUri": "spotify:track:44omXqvJK2KrjQFU6hclWu",
             "trackUrl": "https://open.spotify.com/track/44omXqvJK2KrjQFU6hclWu",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "SHADOW DRIFT 13",
+      "spotify": {
+        "artistId": "18xU09kwEggzgkS1NvXgq6",
+        "artistUri": "spotify:artist:18xU09kwEggzgkS1NvXgq6",
+        "artistUrl": "https://open.spotify.com/artist/18xU09kwEggzgkS1NvXgq6"
+      },
+      "verifiedAt": "2026-12-29T19:45:32.481Z",
+      "tracks": [
+        {
+          "title": "No Way Back",
+          "isrc": "QTAJJ2695899",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27375dbae4f4d488cde3be8c7a9",
+          "spotify": {
+            "trackUri": "spotify:track:3Wipc43trBoNHQ6iK930si",
+            "trackUrl": "https://open.spotify.com/track/3Wipc43trBoNHQ6iK930si",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -61805,6 +62055,31 @@
       ]
     },
     {
+      "name": "TIMEKOPS",
+      "spotify": {
+        "artistId": "0dPwjG5pTdA5vzSIErbJoM",
+        "artistUri": "spotify:artist:0dPwjG5pTdA5vzSIErbJoM",
+        "artistUrl": "https://open.spotify.com/artist/0dPwjG5pTdA5vzSIErbJoM"
+      },
+      "verifiedAt": "2026-12-29T19:42:16.324Z",
+      "tracks": [
+        {
+          "title": "Vibgyor Love",
+          "isrc": "FRPZ92680460",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b2736928ca6f8e8e56ae2689320f",
+          "spotify": {
+            "trackUri": "spotify:track:723iKuAG3HqeZ3PCIhnD1P",
+            "trackUrl": "https://open.spotify.com/track/723iKuAG3HqeZ3PCIhnD1P",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Timmy M. Funkhouse",
       "spotify": {
         "artistId": "77O9fZt9BEvZtQWFAX01uy",
@@ -64310,6 +64585,31 @@
             "albumUri": "spotify:album:0pEU0A1dGaJFDndDCdxBqI",
             "albumUrl": "https://open.spotify.com/album/0pEU0A1dGaJFDndDCdxBqI",
             "albumName": "Glory Dream"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Vel Sora",
+      "spotify": {
+        "artistId": "5xMfNuMCptE0a9BjrOXJgr",
+        "artistUri": "spotify:artist:5xMfNuMCptE0a9BjrOXJgr",
+        "artistUrl": "https://open.spotify.com/artist/5xMfNuMCptE0a9BjrOXJgr"
+      },
+      "verifiedAt": "2026-12-29T19:43:11.400Z",
+      "tracks": [
+        {
+          "title": "Gravity on My Skin",
+          "isrc": "DEAR42658546",
+          "releaseDate": "2026-12-28",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b2734ccf8013cf6bc8164c04f723",
+          "spotify": {
+            "trackUri": "spotify:track:7CmcNifNrSZlenRqdL5Oig",
+            "trackUrl": "https://open.spotify.com/track/7CmcNifNrSZlenRqdL5Oig",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
