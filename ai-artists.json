@@ -4,7 +4,7 @@
   "detection": "Candidates screened with the SH Labs AI music detector (shlabs.music), each reviewed by hand by Vernon before being listed.",
   "contact": "contact@loved.music",
   "contestation": "If you believe an entry is wrong, write to contact@loved.music; we review and remove mistakes promptly.",
-  "count": 2585,
+  "count": 2590,
   "artists": [
     {
       "name": ".aali",
@@ -1022,6 +1022,31 @@
             "albumUri": "spotify:album:00FsorpnIVkX7arseVsDsT",
             "albumUrl": "https://open.spotify.com/album/00FsorpnIVkX7arseVsDsT",
             "albumName": "Electric Horizon"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AERVAYN",
+      "spotify": {
+        "artistId": "5nxGJr619Oc73BgHhrUFGy",
+        "artistUri": "spotify:artist:5nxGJr619Oc73BgHhrUFGy",
+        "artistUrl": "https://open.spotify.com/artist/5nxGJr619Oc73BgHhrUFGy"
+      },
+      "verifiedAt": "2026-12-30T19:30:42.570Z",
+      "tracks": [
+        {
+          "title": "WE STILL HAVE TOMORROW",
+          "isrc": "QTAJN2685376",
+          "releaseDate": "2026-12-29",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273479974016f1dec0f4ee8bbab",
+          "spotify": {
+            "trackUri": "spotify:track:6Fia5qlH5dpTLRh0HbV6Fx",
+            "trackUrl": "https://open.spotify.com/track/6Fia5qlH5dpTLRh0HbV6Fx",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
           }
         }
       ]
@@ -9673,6 +9698,31 @@
       ]
     },
     {
+      "name": "COLDERWAVE",
+      "spotify": {
+        "artistId": "3WYTsSWkU4uaF80dgqKLK7",
+        "artistUri": "spotify:artist:3WYTsSWkU4uaF80dgqKLK7",
+        "artistUrl": "https://open.spotify.com/artist/3WYTsSWkU4uaF80dgqKLK7"
+      },
+      "verifiedAt": "2026-12-30T19:30:28.676Z",
+      "tracks": [
+        {
+          "title": "'Ağla'",
+          "isrc": "QTAJT2642464",
+          "releaseDate": "2026-12-29",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273931d813041998ce59ed446f7",
+          "spotify": {
+            "trackUri": "spotify:track:53seHnQqRD8qf4k8cCMGs8",
+            "trackUrl": "https://open.spotify.com/track/53seHnQqRD8qf4k8cCMGs8",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
       "name": "Cole Twains",
       "spotify": {
         "artistId": "0uRUP4ktUpUrI6rdNGeK7O",
@@ -13273,6 +13323,31 @@
           "spotify": {
             "trackUri": "spotify:track:1LMBMbZlt6tItARJqBV29V",
             "trackUrl": "https://open.spotify.com/track/1LMBMbZlt6tItARJqBV29V",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Divinely Bright",
+      "spotify": {
+        "artistId": "2DpEjo9bUImE0FUwNSNeTG",
+        "artistUri": "spotify:artist:2DpEjo9bUImE0FUwNSNeTG",
+        "artistUrl": "https://open.spotify.com/artist/2DpEjo9bUImE0FUwNSNeTG"
+      },
+      "verifiedAt": "2026-12-30T19:31:11.760Z",
+      "tracks": [
+        {
+          "title": "Diamond Tears",
+          "isrc": "QTAJG2694431",
+          "releaseDate": "2026-12-29",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b27370858571dba93c81fac0cf96",
+          "spotify": {
+            "trackUri": "spotify:track:7fpyJmz0rkzbyg9qwlDcLa",
+            "trackUrl": "https://open.spotify.com/track/7fpyJmz0rkzbyg9qwlDcLa",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -29776,6 +29851,31 @@
           "spotify": {
             "trackUri": "spotify:track:5g5WpOuAJl363Hw3ANaLEh",
             "trackUrl": "https://open.spotify.com/track/5g5WpOuAJl363Hw3ANaLEh",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Javea crew DJ Carter",
+      "spotify": {
+        "artistId": "0OzBofNPVFUNQrEeIqt2Ru",
+        "artistUri": "spotify:artist:0OzBofNPVFUNQrEeIqt2Ru",
+        "artistUrl": "https://open.spotify.com/artist/0OzBofNPVFUNQrEeIqt2Ru"
+      },
+      "verifiedAt": "2026-12-30T19:30:56.501Z",
+      "tracks": [
+        {
+          "title": "GTA",
+          "isrc": "QTAJJ2677479",
+          "releaseDate": "2026-12-29",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000b273b3e16b50862072ec0706b516",
+          "spotify": {
+            "trackUri": "spotify:track:6qJw00oDyL94oWu6bEPukr",
+            "trackUrl": "https://open.spotify.com/track/6qJw00oDyL94oWu6bEPukr",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
@@ -55197,6 +55297,31 @@
           "spotify": {
             "trackUri": "spotify:track:44omXqvJK2KrjQFU6hclWu",
             "trackUrl": "https://open.spotify.com/track/44omXqvJK2KrjQFU6hclWu",
+            "albumUri": null,
+            "albumUrl": null,
+            "albumName": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Seven Agee",
+      "spotify": {
+        "artistId": "1xg4G5dVHSPDVzstvZfwSC",
+        "artistUri": "spotify:artist:1xg4G5dVHSPDVzstvZfwSC",
+        "artistUrl": "https://open.spotify.com/artist/1xg4G5dVHSPDVzstvZfwSC"
+      },
+      "verifiedAt": "2026-12-30T19:29:05.712Z",
+      "tracks": [
+        {
+          "title": "Delusional",
+          "isrc": "QTAJD2684789",
+          "releaseDate": "2026-12-29",
+          "popularity": 10,
+          "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273a1f6afabda0a5bba75cbe4fc",
+          "spotify": {
+            "trackUri": "spotify:track:3bxFQNpu0Y0I7IP3mMUQ5H",
+            "trackUrl": "https://open.spotify.com/track/3bxFQNpu0Y0I7IP3mMUQ5H",
             "albumUri": null,
             "albumUrl": null,
             "albumName": null
